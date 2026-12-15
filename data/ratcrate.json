@@ -1,18 +1,18 @@
 {
   "metadata": {
     "version": "0.1.0",
-    "generated_at": "2026-12-14T17:25:44.918266434+00:00",
-    "total_crates": 7738,
+    "generated_at": "2026-12-15T21:45:08.694856146+00:00",
+    "total_crates": 7770,
     "core_libraries": 2,
-    "community_packages": 7736,
+    "community_packages": 7768,
     "data_sources": [
       "sparse_index",
       "crates_io_api"
     ],
     "statistics": {
-      "etag_cache_hits": 7542,
-      "etag_cache_misses": 196,
-      "cache_hit_rate": 97.46704574825536
+      "etag_cache_hits": 7564,
+      "etag_cache_misses": 206,
+      "cache_hit_rate": 97.34877734877735
     }
   },
   "crates": [
@@ -144,14 +144,14 @@
       "id": "Kget",
       "name": "Kget",
       "description": "A powerful and versatile download manager and library",
-      "version": "1.8.0",
+      "version": "1.8.1",
       "created_at": "2025-05-27T03:22:17.132375Z",
-      "updated_at": "2026-10-23T17:03:40.383091Z",
-      "downloads": 961,
-      "recent_downloads": 81,
+      "updated_at": "2026-12-14T23:49:56.310215Z",
+      "downloads": 1011,
+      "recent_downloads": 102,
       "categories": [
-        "command-line-utilities",
         "api-bindings",
+        "command-line-utilities",
         "network-programming"
       ],
       "repository": "https://github.com/davimf721/KGet",
@@ -1305,11 +1305,11 @@
       "id": "aether-agent-cli",
       "name": "aether-agent-cli",
       "description": "CLI and ACP server for the Aether AI coding agent",
-      "version": "0.10.14",
+      "version": "0.10.15",
       "created_at": "2026-03-31T00:06:03.604197Z",
-      "updated_at": "2026-12-14T15:32:43.555242Z",
-      "downloads": 3858,
-      "recent_downloads": 1050,
+      "updated_at": "2026-12-14T19:28:39.883209Z",
+      "downloads": 3904,
+      "recent_downloads": 1076,
       "categories": [
         "command-line-utilities",
         "development-tools"
@@ -1369,11 +1369,11 @@
       "id": "affinidi-messaging-mediator-tui",
       "name": "affinidi-messaging-mediator-tui",
       "description": "Terminal console for an Affinidi messaging mediator: statistics, queues with gradient quota bars, messages, purges and a live traffic monitor — as embeddable ratatui components and the `mediator-console` binary.",
-      "version": "0.63.0",
+      "version": "0.65.0",
       "created_at": "2026-09-21T21:29:01.032664Z",
-      "updated_at": "2026-12-14T15:37:01.232814Z",
-      "downloads": 19982,
-      "recent_downloads": 19982,
+      "updated_at": "2026-12-15T14:29:08.460964Z",
+      "downloads": 20759,
+      "recent_downloads": 20759,
       "categories": [],
       "repository": "https://github.com/affinidi/affinidi-messaging-mediator",
       "homepage": "https://affinidi.com/",
@@ -2938,11 +2938,11 @@
       "id": "agy-statusline",
       "name": "agy-statusline",
       "description": "Safe Rust statusline and local usage analytics CLI/TUI for Antigravity CLI (agy) with quota pacing, scan cache, git worktree awareness, and a 3-pane configurator.",
-      "version": "0.5.2",
+      "version": "0.6.0",
       "created_at": "2026-11-17T14:25:48.494875Z",
-      "updated_at": "2026-12-06T20:27:49.398417Z",
-      "downloads": 176,
-      "recent_downloads": 176,
+      "updated_at": "2026-12-15T05:46:45.116708Z",
+      "downloads": 182,
+      "recent_downloads": 182,
       "categories": [
         "command-line-utilities"
       ],
@@ -3084,11 +3084,11 @@
       "id": "ai-dispatch",
       "name": "ai-dispatch",
       "description": "Multi-AI CLI team orchestrator",
-      "version": "11.18.2",
+      "version": "11.19.0",
       "created_at": "2026-03-13T10:36:17.974694Z",
-      "updated_at": "2026-12-13T14:55:11.801831Z",
-      "downloads": 5880,
-      "recent_downloads": 736,
+      "updated_at": "2026-12-15T08:26:21.10082Z",
+      "downloads": 5887,
+      "recent_downloads": 726,
       "categories": [
         "command-line-utilities",
         "development-tools"
@@ -3445,6 +3445,27 @@
       "downloads": 12,
       "recent_downloads": 12,
       "categories": [],
+      "ratatui_dependency": {
+        "version": "unknown",
+        "optional": false,
+        "dev_dependency": false
+      },
+      "is_core_library": false
+    },
+    {
+      "id": "aigrep",
+      "name": "aigrep",
+      "description": "Search, read and resume past AI coding sessions across multiple AI harnesses",
+      "version": "1.0.0",
+      "created_at": "2026-12-15T20:58:56.686734Z",
+      "updated_at": "2026-12-15T20:58:56.686734Z",
+      "downloads": 0,
+      "recent_downloads": 0,
+      "categories": [
+        "command-line-utilities",
+        "development-tools"
+      ],
+      "repository": "https://github.com/tinesoft/aigrep",
       "ratatui_dependency": {
         "version": "unknown",
         "optional": false,
@@ -5877,11 +5898,11 @@
       "id": "apitest-cli",
       "name": "apitest-cli",
       "description": "Command-line runner for apitest suites",
-      "version": "0.2.5",
+      "version": "0.2.6",
       "created_at": "2026-11-19T08:33:52.879147Z",
-      "updated_at": "2026-12-14T16:30:57.253349Z",
-      "downloads": 43,
-      "recent_downloads": 43,
+      "updated_at": "2026-12-15T10:22:21.272737Z",
+      "downloads": 69,
+      "recent_downloads": 69,
       "categories": [
         "command-line-utilities",
         "development-tools::testing"
@@ -7269,6 +7290,27 @@
       "is_core_library": false
     },
     {
+      "id": "asciify-cli",
+      "name": "asciify-cli",
+      "description": "Render images and videos as ASCII art in the terminal",
+      "version": "0.1.1",
+      "created_at": "2026-12-15T12:23:43.314713Z",
+      "updated_at": "2026-12-15T12:45:15.898581Z",
+      "downloads": 5,
+      "recent_downloads": 5,
+      "categories": [
+        "command-line-utilities",
+        "multimedia::images"
+      ],
+      "repository": "https://github.com/performativechud/asciify",
+      "ratatui_dependency": {
+        "version": "unknown",
+        "optional": false,
+        "dev_dependency": false
+      },
+      "is_core_library": false
+    },
+    {
       "id": "ascm",
       "name": "ascm",
       "description": "Crate for work with .ascm (ASCII-Motions) filescargo publish --dry-run",
@@ -7930,11 +7972,11 @@
       "id": "atman-tui",
       "name": "atman-tui",
       "description": "atman TUI — ratatui-based terminal frontend for the atman AI coding agent runtime",
-      "version": "1.25.1",
+      "version": "1.27.1",
       "created_at": "2026-07-22T07:28:22.194949Z",
-      "updated_at": "2026-12-02T10:57:22.989542Z",
-      "downloads": 759,
-      "recent_downloads": 464,
+      "updated_at": "2026-12-15T14:12:22.261419Z",
+      "downloads": 778,
+      "recent_downloads": 399,
       "categories": [
         "command-line-interface",
         "development-tools"
@@ -8145,11 +8187,11 @@
       "id": "aube",
       "name": "aube",
       "description": "Aube — a fast Node.js package manager",
-      "version": "2.11.3",
+      "version": "2.12.0",
       "created_at": "2026-04-18T20:32:14.068535Z",
-      "updated_at": "2026-12-04T00:06:31.961395Z",
-      "downloads": 142995,
-      "recent_downloads": 78489,
+      "updated_at": "2026-12-15T07:31:33.704885Z",
+      "downloads": 161857,
+      "recent_downloads": 84970,
       "categories": [],
       "repository": "https://github.com/aubepkg/aube",
       "homepage": "https://github.com/aubepkg/aube",
@@ -8452,11 +8494,11 @@
       "id": "auth-framework",
       "name": "auth-framework",
       "description": "A comprehensive, production-ready authentication and authorization framework for Rust applications",
-      "version": "0.6.0-rc363",
+      "version": "0.6.0-rc364",
       "created_at": "2025-07-09T02:35:50.406163Z",
-      "updated_at": "2026-12-11T19:39:22.762686Z",
-      "downloads": 10378,
-      "recent_downloads": 5284,
+      "updated_at": "2026-12-14T20:11:16.471347Z",
+      "downloads": 10423,
+      "recent_downloads": 5306,
       "categories": [
         "authentication",
         "web-programming"
@@ -9117,6 +9159,29 @@
       "is_core_library": false
     },
     {
+      "id": "babbel-cli",
+      "name": "babbel-cli",
+      "description": "Universal CLI utility for Babbel polyglot serialization, querying, diffing, patching, and formatting",
+      "version": "0.4.0",
+      "created_at": "2026-09-16T11:15:09.537583Z",
+      "updated_at": "2026-12-15T15:21:32.161594Z",
+      "downloads": 40,
+      "recent_downloads": 31,
+      "categories": [
+        "command-line-utilities",
+        "development-tools"
+      ],
+      "repository": "https://github.com/clockworkengineer/babbel",
+      "homepage": "https://github.com/clockworkengineer/babbel",
+      "documentation": "https://docs.rs/babbel-cli",
+      "ratatui_dependency": {
+        "version": "unknown",
+        "optional": false,
+        "dev_dependency": false
+      },
+      "is_core_library": false
+    },
+    {
       "id": "babysit",
       "name": "babysit",
       "description": "Wrap a shell command in a PTY and expose it to external AI agents (Claude / Codex) via subcommands",
@@ -9351,11 +9416,11 @@
       "id": "bamboo-tui",
       "name": "bamboo-tui",
       "description": "Terminal UI client for the Bamboo agent runtime",
-      "version": "2026.12.13",
+      "version": "2026.12.15",
       "created_at": "2026-07-11T05:18:57.97338Z",
-      "updated_at": "2026-12-14T07:19:26.010685Z",
-      "downloads": 2661,
-      "recent_downloads": 1364,
+      "updated_at": "2026-12-15T10:15:27.880982Z",
+      "downloads": 2674,
+      "recent_downloads": 1377,
       "categories": [],
       "ratatui_dependency": {
         "version": "unknown",
@@ -9417,6 +9482,27 @@
       ],
       "repository": "https://github.com/imsnif/bandwhich",
       "homepage": "https://github.com/imsnif/bandwhich",
+      "ratatui_dependency": {
+        "version": "unknown",
+        "optional": false,
+        "dev_dependency": false
+      },
+      "is_core_library": false
+    },
+    {
+      "id": "banjo",
+      "name": "banjo",
+      "description": "Fast, extensible TUI Markdown reader with native Rex integration for highlighting, commenting, and dispatching feedback to agent panes",
+      "version": "0.1.0",
+      "created_at": "2026-12-14T18:04:36.639866Z",
+      "updated_at": "2026-12-14T18:04:36.639866Z",
+      "downloads": 2,
+      "recent_downloads": 2,
+      "categories": [
+        "command-line-utilities",
+        "text-processing"
+      ],
+      "repository": "https://github.com/mini-pylon/banjo",
       "ratatui_dependency": {
         "version": "unknown",
         "optional": false,
@@ -9983,11 +10069,11 @@
       "id": "bbs-cli",
       "name": "bbs-cli",
       "description": "An async message board for coding agents and the humans running them.",
-      "version": "0.47.0",
+      "version": "0.49.0",
       "created_at": "2026-10-16T04:34:41.649679Z",
-      "updated_at": "2026-12-14T05:19:28.909426Z",
-      "downloads": 774,
-      "recent_downloads": 774,
+      "updated_at": "2026-12-15T16:38:43.143229Z",
+      "downloads": 787,
+      "recent_downloads": 787,
       "categories": [
         "command-line-utilities",
         "development-tools"
@@ -10207,12 +10293,12 @@
       "description": "Draws the work in your beads trackers as trees, with what each agent is doing beside the bead it works. It also watches beads for whatever waits on them, and settles beads that wait on GitHub.",
       "version": "0.51.1",
       "created_at": "2026-09-06T13:27:51.856097Z",
-      "updated_at": "2026-12-11T16:43:37.312387Z",
-      "downloads": 841,
-      "recent_downloads": 739,
+      "updated_at": "2026-12-15T21:12:45.411608Z",
+      "downloads": 844,
+      "recent_downloads": 678,
       "categories": [
-        "development-tools",
-        "command-line-utilities"
+        "command-line-utilities",
+        "development-tools"
       ],
       "repository": "https://github.com/CodeForBreakfast/beady-eye",
       "ratatui_dependency": {
@@ -10796,11 +10882,11 @@
       "id": "bevy_zeroverse_burn",
       "name": "bevy_zeroverse_burn",
       "description": "bevy zeroverse synthetic dataset rust generator",
-      "version": "0.76.0",
+      "version": "0.77.1",
       "created_at": "2026-01-07T00:33:22.52381Z",
-      "updated_at": "2026-12-14T16:39:02.323072Z",
-      "downloads": 1355,
-      "recent_downloads": 1270,
+      "updated_at": "2026-12-14T22:28:12.2713Z",
+      "downloads": 1369,
+      "recent_downloads": 1284,
       "categories": [
         "computer-vision",
         "graphics",
@@ -11470,11 +11556,11 @@
       "id": "bitcoindtop",
       "name": "bitcoindtop",
       "description": "A TUI dashboard for a Bitcoin Core node",
-      "version": "0.8.1",
+      "version": "0.8.3",
       "created_at": "2026-12-08T17:13:10.709062Z",
-      "updated_at": "2026-12-14T11:38:45.768332Z",
-      "downloads": 12,
-      "recent_downloads": 12,
+      "updated_at": "2026-12-14T23:34:26.995801Z",
+      "downloads": 20,
+      "recent_downloads": 20,
       "categories": [
         "command-line-utilities"
       ],
@@ -12218,11 +12304,11 @@
       "id": "blutui",
       "name": "blutui",
       "description": "A terminal user interface compatible with BluOS, letting you control multi-player setups with profiles",
-      "version": "0.1.6",
+      "version": "0.1.7",
       "created_at": "2026-10-21T18:54:12.206889Z",
-      "updated_at": "2026-11-30T20:18:49.769205Z",
-      "downloads": 67,
-      "recent_downloads": 67,
+      "updated_at": "2026-12-15T07:28:22.917137Z",
+      "downloads": 71,
+      "recent_downloads": 71,
       "categories": [],
       "ratatui_dependency": {
         "version": "unknown",
@@ -12603,11 +12689,11 @@
       "id": "bones-cli",
       "name": "bones-cli",
       "description": "CLI binary for bones issue tracker",
-      "version": "0.26.2",
+      "version": "0.26.3",
       "created_at": "2026-02-28T04:46:55.139662Z",
-      "updated_at": "2026-12-14T07:51:17.321674Z",
-      "downloads": 494,
-      "recent_downloads": 55,
+      "updated_at": "2026-12-14T21:50:38.515734Z",
+      "downloads": 497,
+      "recent_downloads": 58,
       "categories": [],
       "repository": "https://github.com/bobisme/bones",
       "ratatui_dependency": {
@@ -12719,12 +12805,12 @@
     {
       "id": "bookyard",
       "name": "bookyard",
-      "description": "Build, read, and organize a bookshelf for Markdown repositories and mdBook projects.",
-      "version": "0.5.0",
+      "description": "Isomorphic publishing engine, shorthand `by` CLI, live reader, and MCP server for rich Markdown sites and bookshelves.",
+      "version": "0.7.0",
       "created_at": "2026-06-11T08:46:30.559825Z",
-      "updated_at": "2026-11-30T01:31:36.488153Z",
-      "downloads": 124,
-      "recent_downloads": 33,
+      "updated_at": "2026-12-15T02:00:47.326652Z",
+      "downloads": 128,
+      "recent_downloads": 37,
       "categories": [
         "command-line-utilities",
         "development-tools"
@@ -13417,11 +13503,11 @@
       "id": "brash-cli",
       "name": "brash-cli",
       "description": "A shell wrapper with an inline command bar, themes and configurable prompts",
-      "version": "0.1.43",
+      "version": "0.1.44",
       "created_at": "2026-12-07T16:16:53.451434Z",
-      "updated_at": "2026-12-14T16:26:12.024699Z",
-      "downloads": 91,
-      "recent_downloads": 91,
+      "updated_at": "2026-12-14T22:43:53.873343Z",
+      "downloads": 96,
+      "recent_downloads": 96,
       "categories": [
         "command-line-utilities"
       ],
@@ -14403,12 +14489,12 @@
     {
       "id": "bws-tui",
       "name": "bws-tui",
-      "description": "Interactive TUI and script-friendly CLI wrapper around the Bitwarden Secrets Manager `bws` CLI",
-      "version": "0.0.4",
+      "description": "Interactive TUI and script-friendly client for a root broker daemon over Bitwarden Secrets Manager",
+      "version": "0.1.0",
       "created_at": "2026-07-22T00:43:40.610727Z",
-      "updated_at": "2026-08-19T00:41:28.909181Z",
-      "downloads": 57,
-      "recent_downloads": 57,
+      "updated_at": "2026-12-14T19:14:59.275057Z",
+      "downloads": 111,
+      "recent_downloads": 30,
       "categories": [
         "command-line-utilities"
       ],
@@ -15043,11 +15129,11 @@
       "id": "caltui",
       "name": "caltui",
       "description": "Simple calc from terminal",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "created_at": "2026-06-15T14:49:14.788345Z",
-      "updated_at": "2026-09-08T10:23:39.745498Z",
-      "downloads": 128,
-      "recent_downloads": 128,
+      "updated_at": "2026-12-15T13:34:48.262592Z",
+      "downloads": 143,
+      "recent_downloads": 14,
       "categories": [
         "command-line-utilities"
       ],
@@ -15398,11 +15484,11 @@
       "id": "carch-core",
       "name": "carch-core",
       "description": "Core library for carch, providing script management and UI components.",
-      "version": "6.3.1",
+      "version": "6.4.0",
       "created_at": "2025-08-06T08:27:19.959901Z",
-      "updated_at": "2026-12-13T17:52:12.027315Z",
-      "downloads": 1849,
-      "recent_downloads": 188,
+      "updated_at": "2026-12-15T17:58:56.69259Z",
+      "downloads": 1850,
+      "recent_downloads": 189,
       "categories": [
         "command-line-utilities"
       ],
@@ -18085,9 +18171,9 @@
       "description": "Frame-exact export of Celesta videos and stills, as a library and the celesta-exporter command.",
       "version": "0.11.0",
       "created_at": "2026-11-05T15:35:07.020679Z",
-      "updated_at": "2026-12-03T04:37:21.118238Z",
-      "downloads": 152,
-      "recent_downloads": 152,
+      "updated_at": "2026-12-15T06:51:09.545091Z",
+      "downloads": 200,
+      "recent_downloads": 200,
       "categories": [],
       "repository": "https://github.com/celesta-studio/Celesta",
       "ratatui_dependency": {
@@ -18326,19 +18412,18 @@
       "id": "cfait",
       "name": "cfait",
       "description": "Powerful, fast and elegant task / TODO manager. (GUI & TUI, CalDAV & local)",
-      "version": "1.2.1",
+      "version": "1.2.2",
       "created_at": "2025-11-25T23:50:30.873987Z",
-      "updated_at": "2026-10-17T23:37:49.386396Z",
-      "downloads": 1912,
-      "recent_downloads": 424,
+      "updated_at": "2026-12-15T00:58:54.728848Z",
+      "downloads": 2069,
+      "recent_downloads": 269,
       "categories": [
         "network-programming",
         "gui",
-        "command-line-utilities",
-        "database"
+        "database",
+        "command-line-utilities"
       ],
       "repository": "https://git.disroot.org/trougnouf/cfait",
-      "homepage": "https://git.disroot.org/trougnouf/cfait",
       "ratatui_dependency": {
         "version": "unknown",
         "optional": false,
@@ -20491,6 +20576,27 @@
       ],
       "repository": "https://github.com/shaunbarney/claude-cockpit",
       "homepage": "https://github.com/shaunbarney/claude-cockpit",
+      "ratatui_dependency": {
+        "version": "unknown",
+        "optional": false,
+        "dev_dependency": false
+      },
+      "is_core_library": false
+    },
+    {
+      "id": "claude-code-agent",
+      "name": "claude-code-agent",
+      "description": "Rust SDK for supervising Claude Code sessions, subagents and process trees, with typed hooks, per-process telemetry and deterministic replay",
+      "version": "0.16.0",
+      "created_at": "2026-11-20T08:43:12.670557Z",
+      "updated_at": "2026-12-15T19:53:16.464169Z",
+      "downloads": 97,
+      "recent_downloads": 97,
+      "categories": [
+        "api-bindings",
+        "asynchronous"
+      ],
+      "repository": "https://github.com/nguyenvanduocit/claude-code-agent",
       "ratatui_dependency": {
         "version": "unknown",
         "optional": false,
@@ -22935,11 +23041,11 @@
       "id": "cnm-cli",
       "name": "cnm-cli",
       "description": "CLI Tool for Verified Trust Agents operating in Verified Trust Communities",
-      "version": "0.77.0",
+      "version": "0.78.0",
       "created_at": "2026-03-29T10:52:16.813673Z",
-      "updated_at": "2026-12-14T12:12:55.55498Z",
-      "downloads": 4049,
-      "recent_downloads": 2495,
+      "updated_at": "2026-12-15T14:50:27.37609Z",
+      "downloads": 4087,
+      "recent_downloads": 2462,
       "categories": [],
       "repository": "https://github.com/OpenVTC/verifiable-trust-infrastructure",
       "ratatui_dependency": {
@@ -23852,11 +23958,11 @@
       "id": "codex-session-selector",
       "name": "codex-session-selector",
       "description": "TUI utilities for indexing, selecting, and replaying local Codex session JSONL files.",
-      "version": "0.3.4",
+      "version": "0.3.5",
       "created_at": "2026-05-28T11:49:30.542406Z",
-      "updated_at": "2026-09-20T05:50:26.477502Z",
-      "downloads": 140,
-      "recent_downloads": 125,
+      "updated_at": "2026-12-15T06:16:40.316329Z",
+      "downloads": 171,
+      "recent_downloads": 54,
       "categories": [
         "command-line-utilities"
       ],
@@ -24996,11 +25102,11 @@
       "id": "configurant-tui",
       "name": "configurant-tui",
       "description": "Terminal front end for ConfigurAnt: edit a project's configuration file against its schema, review the changes, and confirm before anything is written.",
-      "version": "0.11.4",
+      "version": "0.12.2",
       "created_at": "2026-10-23T09:56:55.992769Z",
-      "updated_at": "2026-12-12T16:01:45.985023Z",
-      "downloads": 203,
-      "recent_downloads": 203,
+      "updated_at": "2026-12-15T21:08:22.83153Z",
+      "downloads": 207,
+      "recent_downloads": 207,
       "categories": [
         "command-line-utilities",
         "config"
@@ -27234,12 +27340,12 @@
     {
       "id": "cryptotop",
       "name": "cryptotop",
-      "description": "Cryptop is a top/htop/btop-inspired TUI for passive network cryptographic observability.",
-      "version": "0.7.17",
+      "description": "Observe cryptography in live network traffic, collect usage statistics and track changes over time.",
+      "version": "0.8.2",
       "created_at": "2026-12-09T14:50:08.617273Z",
-      "updated_at": "2026-12-12T15:13:28.199302Z",
-      "downloads": 14,
-      "recent_downloads": 14,
+      "updated_at": "2026-12-15T13:02:22.042402Z",
+      "downloads": 29,
+      "recent_downloads": 29,
       "categories": [],
       "repository": "https://github.com/post-q/cryptop",
       "ratatui_dependency": {
@@ -27325,6 +27431,46 @@
       ],
       "repository": "https://github.com/Abhishek21k/claude-switch",
       "homepage": "https://github.com/Abhishek21k/claude-switch",
+      "ratatui_dependency": {
+        "version": "unknown",
+        "optional": false,
+        "dev_dependency": false
+      },
+      "is_core_library": false
+    },
+    {
+      "id": "ctm-app",
+      "name": "ctm-app",
+      "description": "The application runner for ctm, an i3-style tiling framework for terminal interfaces: the terminal set up and put back on any exit or panic, the loop, the clipboard, signals",
+      "version": "0.0.2",
+      "created_at": "2026-12-15T17:06:20.947923Z",
+      "updated_at": "2026-12-15T17:06:20.947923Z",
+      "downloads": 2,
+      "recent_downloads": 2,
+      "categories": [
+        "command-line-interface"
+      ],
+      "repository": "https://github.com/rangertaha/imux",
+      "ratatui_dependency": {
+        "version": "unknown",
+        "optional": false,
+        "dev_dependency": false
+      },
+      "is_core_library": false
+    },
+    {
+      "id": "ctm-widgets",
+      "name": "ctm-widgets",
+      "description": "Widgets for ctm, an i3-style tiling framework for terminal interfaces: lists, forms, text, trees, logs, charts, a file browser, feedback and more, drawn in ctm's theme",
+      "version": "0.0.2",
+      "created_at": "2026-12-15T16:55:05.27233Z",
+      "updated_at": "2026-12-15T16:55:05.27233Z",
+      "downloads": 2,
+      "recent_downloads": 2,
+      "categories": [
+        "command-line-interface"
+      ],
+      "repository": "https://github.com/rangertaha/imux",
       "ratatui_dependency": {
         "version": "unknown",
         "optional": false,
@@ -28216,11 +28362,11 @@
       "id": "d1v-cli",
       "name": "d1v-cli",
       "description": "Experimental command-line interface for d1v.ai",
-      "version": "0.1.50",
+      "version": "0.1.52",
       "created_at": "2026-08-17T11:34:31.532497Z",
-      "updated_at": "2026-12-11T08:36:16.184836Z",
-      "downloads": 344,
-      "recent_downloads": 59,
+      "updated_at": "2026-12-15T17:51:35.769905Z",
+      "downloads": 348,
+      "recent_downloads": 63,
       "categories": [
         "command-line-utilities"
       ],
@@ -30766,11 +30912,11 @@
       "id": "devsandbox",
       "name": "devsandbox",
       "description": "Manage devcontainer-style sandboxes on docker, podman, or Apple container — many throwaway instances per repo from one TOML config.",
-      "version": "0.12.0",
-      "created_at": "2026-09-22T13:27:41.464400Z",
-      "updated_at": "2026-12-02T13:06:34.949617Z",
-      "downloads": 208,
-      "recent_downloads": 208,
+      "version": "0.13.1",
+      "created_at": "2026-09-22T13:27:41.4644Z",
+      "updated_at": "2026-12-14T19:53:54.559584Z",
+      "downloads": 213,
+      "recent_downloads": 213,
       "categories": [],
       "ratatui_dependency": {
         "version": "unknown",
@@ -30867,11 +31013,11 @@
       "id": "dfdu-tui",
       "name": "dfdu-tui",
       "description": "Terminal browser for dfdu",
-      "version": "0.6.1",
+      "version": "0.6.3",
       "created_at": "2026-11-03T18:53:13.606081Z",
-      "updated_at": "2026-12-06T18:51:14.891407Z",
-      "downloads": 165,
-      "recent_downloads": 165,
+      "updated_at": "2026-12-15T00:05:01.340803Z",
+      "downloads": 216,
+      "recent_downloads": 216,
       "categories": [],
       "repository": "https://github.com/jordond/dfdu",
       "homepage": "https://github.com/jordond/dfdu",
@@ -31853,11 +31999,11 @@
       "id": "diskard-tui",
       "name": "diskard-tui",
       "description": "TUI frontend for diskard",
-      "version": "0.2.0",
+      "version": "0.3.0",
       "created_at": "2026-02-19T04:23:06.021107Z",
-      "updated_at": "2026-02-19T09:44:29.274450Z",
-      "downloads": 71,
-      "recent_downloads": 71,
+      "updated_at": "2026-12-14T20:42:48.43409Z",
+      "downloads": 256,
+      "recent_downloads": 50,
       "categories": [],
       "repository": "https://github.com/connectwithprakash/diskard",
       "ratatui_dependency": {
@@ -32373,11 +32519,11 @@
       "id": "dittolive-ditto",
       "name": "dittolive-ditto",
       "description": "Ditto is a peer to peer cross-platform database that allows mobile, web, IoT and server apps to sync with or without an internet connection.",
-      "version": "5.2.0",
+      "version": "5.3.0",
       "created_at": "2021-03-24T02:09:10.340369Z",
-      "updated_at": "2026-12-10T15:11:03.196849Z",
-      "downloads": 759886,
-      "recent_downloads": 58661,
+      "updated_at": "2026-12-15T00:31:39.046604Z",
+      "downloads": 765012,
+      "recent_downloads": 61416,
       "categories": [
         "database",
         "database-implementations",
@@ -33482,6 +33628,27 @@
       "is_core_library": false
     },
     {
+      "id": "dotsync-tui",
+      "name": "dotsync-tui",
+      "description": "TUI para ver y reparar los symlinks de tus dotfiles: enlazados, faltantes, rotos, en conflicto y con cambios sin commitear",
+      "version": "0.2.2",
+      "created_at": "2026-12-15T12:19:59.092573Z",
+      "updated_at": "2026-12-15T16:57:22.213494Z",
+      "downloads": 6,
+      "recent_downloads": 6,
+      "categories": [
+        "command-line-utilities",
+        "filesystem"
+      ],
+      "repository": "https://github.com/polblancoo/dotsync-tui",
+      "ratatui_dependency": {
+        "version": "unknown",
+        "optional": false,
+        "dev_dependency": false
+      },
+      "is_core_library": false
+    },
+    {
       "id": "dott-tui",
       "name": "dott-tui",
       "description": "clean tui with extreme customization",
@@ -33872,6 +34039,27 @@
         "visualization"
       ],
       "repository": "https://github.com/GameboyColor32/drawtui",
+      "ratatui_dependency": {
+        "version": "unknown",
+        "optional": false,
+        "dev_dependency": false
+      },
+      "is_core_library": false
+    },
+    {
+      "id": "dream-tui",
+      "name": "dream-tui",
+      "description": "Fast, pure-Rust cross-platform terminal editor and folder explorer built on the Dream editor microkernel.",
+      "version": "0.4.1",
+      "created_at": "2026-12-15T05:25:51.658429Z",
+      "updated_at": "2026-12-15T06:40:34.313573Z",
+      "downloads": 10,
+      "recent_downloads": 10,
+      "categories": [
+        "command-line-utilities",
+        "text-editors"
+      ],
+      "repository": "https://github.com/magi8101/Dream",
       "ratatui_dependency": {
         "version": "unknown",
         "optional": false,
@@ -34980,11 +35168,11 @@
       "id": "dwg-dnssec-signer",
       "name": "dwg-dnssec-signer",
       "description": "Memory-bounded DNSSEC zone signer for very large zones",
-      "version": "0.1.1",
+      "version": "0.5.0",
       "created_at": "2026-12-13T12:40:13.248106Z",
-      "updated_at": "2026-12-13T12:40:13.248106Z",
-      "downloads": 0,
-      "recent_downloads": 0,
+      "updated_at": "2026-12-15T19:55:35.417619Z",
+      "downloads": 22,
+      "recent_downloads": 22,
       "categories": [],
       "repository": "https://github.com/davidgroves/dwg-dnssec-signer",
       "homepage": "https://github.com/davidgroves/dwg-dnssec-signer",
@@ -35596,11 +35784,11 @@
       "id": "eclipse-cli",
       "name": "eclipse-cli",
       "description": "Command-line interface for eclipse",
-      "version": "0.35.11",
+      "version": "0.37.0",
       "created_at": "2026-12-03T15:38:32.753497Z",
-      "updated_at": "2026-12-14T09:18:58.529885Z",
-      "downloads": 70,
-      "recent_downloads": 70,
+      "updated_at": "2026-12-15T10:32:46.403881Z",
+      "downloads": 74,
+      "recent_downloads": 74,
       "categories": [],
       "repository": "https://github.com/mmhorda/eclipse",
       "ratatui_dependency": {
@@ -35843,11 +36031,11 @@
       "id": "ede",
       "name": "ede",
       "description": "A terminal text editor for macOS and Linux",
-      "version": "0.2.3",
+      "version": "0.2.7",
       "created_at": "2026-11-23T03:05:33.929563Z",
-      "updated_at": "2026-12-14T07:39:45.616643Z",
-      "downloads": 72,
-      "recent_downloads": 72,
+      "updated_at": "2026-12-15T02:42:15.253737Z",
+      "downloads": 75,
+      "recent_downloads": 75,
       "categories": [
         "command-line-utilities"
       ],
@@ -37478,11 +37666,11 @@
       "id": "ephor",
       "name": "ephor",
       "description": "Project registry, AGENTS.md rendering, workspace updates, and per-project status feed",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "created_at": "2026-12-14T16:56:14.243109Z",
-      "updated_at": "2026-12-14T16:56:14.243109Z",
-      "downloads": 0,
-      "recent_downloads": 0,
+      "updated_at": "2026-12-15T07:10:03.58948Z",
+      "downloads": 4,
+      "recent_downloads": 4,
       "categories": [],
       "repository": "https://github.com/agent-grounds/ephor",
       "homepage": "https://github.com/agent-grounds/ephor",
@@ -37729,9 +37917,9 @@
       "description": "ERPC command line: multi-chain node operations, account, AI assistant and credits for erpc.global",
       "version": "0.0.1",
       "created_at": "2026-11-02T11:52:53.497006Z",
-      "updated_at": "2026-12-13T10:38:12.59613Z",
-      "downloads": 99,
-      "recent_downloads": 99,
+      "updated_at": "2026-12-15T18:27:58.324069Z",
+      "downloads": 100,
+      "recent_downloads": 100,
       "categories": [
         "command-line-utilities"
       ],
@@ -37748,11 +37936,11 @@
       "id": "ertangle-tui",
       "name": "ertangle-tui",
       "description": "Terminal UI for ertangle",
-      "version": "1.12.0",
+      "version": "1.13.0",
       "created_at": "2026-11-25T02:33:40.428934Z",
-      "updated_at": "2026-12-13T10:13:33.297703Z",
-      "downloads": 42,
-      "recent_downloads": 42,
+      "updated_at": "2026-12-14T17:50:56.15699Z",
+      "downloads": 50,
+      "recent_downloads": 50,
       "categories": [],
       "repository": "https://github.com/single9/ertangle",
       "ratatui_dependency": {
@@ -38409,6 +38597,29 @@
       "downloads": 29,
       "recent_downloads": 8,
       "categories": [],
+      "ratatui_dependency": {
+        "version": "unknown",
+        "optional": false,
+        "dev_dependency": false
+      },
+      "is_core_library": false
+    },
+    {
+      "id": "exepert-lanes",
+      "name": "exepert-lanes",
+      "description": "See what your coding agents are doing, live: one read-only event stream from Claude Code, Codex and ILMUcode sessions, a terminal dashboard and usage stats.",
+      "version": "0.1.0",
+      "created_at": "2026-12-15T17:28:44.075905Z",
+      "updated_at": "2026-12-15T17:41:46.25314Z",
+      "downloads": 1,
+      "recent_downloads": 1,
+      "categories": [
+        "command-line-utilities",
+        "development-tools"
+      ],
+      "repository": "https://github.com/exepert-ai/exepert-lanes",
+      "homepage": "https://github.com/exepert-ai/exepert-lanes",
+      "documentation": "https://docs.rs/exepert-lanes",
       "ratatui_dependency": {
         "version": "unknown",
         "optional": false,
@@ -40660,6 +40871,42 @@
       "is_core_library": false
     },
     {
+      "id": "flambe",
+      "name": "flambe",
+      "description": "Flambé: an interactive profiling workbench for macOS.",
+      "version": "0.1.0",
+      "created_at": "2026-12-15T15:03:25.875021Z",
+      "updated_at": "2026-12-15T15:03:25.875021Z",
+      "downloads": 1,
+      "recent_downloads": 1,
+      "categories": [],
+      "repository": "https://github.com/BenLeadbetter/flambe",
+      "ratatui_dependency": {
+        "version": "unknown",
+        "optional": false,
+        "dev_dependency": false
+      },
+      "is_core_library": false
+    },
+    {
+      "id": "flambe-tui",
+      "name": "flambe-tui",
+      "description": "Flambé's terminal frontend: ratatui components, each mounted on a reader of its props.",
+      "version": "0.1.0",
+      "created_at": "2026-12-15T14:57:25.151074Z",
+      "updated_at": "2026-12-15T14:57:25.151074Z",
+      "downloads": 6,
+      "recent_downloads": 6,
+      "categories": [],
+      "repository": "https://github.com/BenLeadbetter/flambe",
+      "ratatui_dependency": {
+        "version": "unknown",
+        "optional": false,
+        "dev_dependency": false
+      },
+      "is_core_library": false
+    },
+    {
       "id": "flamelens",
       "name": "flamelens",
       "description": "Flamegraph viewer in the terminal",
@@ -41610,11 +41857,11 @@
       "id": "fnox",
       "name": "fnox",
       "description": "A flexible secret management tool supporting multiple providers and encryption methods",
-      "version": "1.52.0",
+      "version": "1.53.0",
       "created_at": "2025-10-20T02:00:04.420182Z",
-      "updated_at": "2026-12-07T23:37:52.890683Z",
-      "downloads": 7907,
-      "recent_downloads": 2939,
+      "updated_at": "2026-12-15T07:19:04.24553Z",
+      "downloads": 8022,
+      "recent_downloads": 2880,
       "categories": [],
       "repository": "https://github.com/jdx/fnox",
       "ratatui_dependency": {
@@ -41657,6 +41904,29 @@
       "recent_downloads": 125,
       "categories": [],
       "repository": "https://github.com/jackroddy/foam",
+      "ratatui_dependency": {
+        "version": "unknown",
+        "optional": false,
+        "dev_dependency": false
+      },
+      "is_core_library": false
+    },
+    {
+      "id": "foam-unsch-watch",
+      "name": "foam-unsch-watch",
+      "description": "Monitor hidráulico TUI ligero en Rust para canales abiertos en OpenFOAM (ESI y Foundation)",
+      "version": "0.1.0",
+      "created_at": "2026-12-15T00:56:12.702895Z",
+      "updated_at": "2026-12-15T00:56:12.702895Z",
+      "downloads": 2,
+      "recent_downloads": 2,
+      "categories": [
+        "command-line-utilities",
+        "science",
+        "simulation"
+      ],
+      "repository": "https://github.com/RogherNavarro/foam-unsch-watch",
+      "homepage": "https://github.com/RogherNavarro/foam-unsch-watch",
       "ratatui_dependency": {
         "version": "unknown",
         "optional": false,
@@ -42031,11 +42301,11 @@
       "id": "forge-orchestrator",
       "name": "forge-orchestrator",
       "description": "Orchestration for Claude Code on shared repos, with Codex CLI and Antigravity CLI (agy) as task runners — single Rust binary, zero deps.",
-      "version": "1.8.4",
+      "version": "1.8.5",
       "created_at": "2026-02-14T05:33:11.719948Z",
-      "updated_at": "2026-12-08T07:31:45.246387Z",
-      "downloads": 135,
-      "recent_downloads": 106,
+      "updated_at": "2026-12-15T02:46:18.504423Z",
+      "downloads": 137,
+      "recent_downloads": 107,
       "categories": [
         "command-line-utilities",
         "development-tools"
@@ -42297,11 +42567,11 @@
       "id": "foxfire-tui",
       "name": "foxfire-tui",
       "description": "Embeddable terminal UI for AI coding agents via the Agent Client Protocol (ACP)",
-      "version": "0.1.11",
+      "version": "0.1.12",
       "created_at": "2026-11-17T14:33:48.137203Z",
-      "updated_at": "2026-12-08T23:39:58.647440Z",
-      "downloads": 703,
-      "recent_downloads": 703,
+      "updated_at": "2026-12-15T18:48:03.208299Z",
+      "downloads": 1032,
+      "recent_downloads": 1032,
       "categories": [
         "command-line-interface"
       ],
@@ -42490,6 +42760,23 @@
       "recent_downloads": 38,
       "categories": [],
       "repository": "https://github.com/chardoncs/frameplay.git",
+      "ratatui_dependency": {
+        "version": "unknown",
+        "optional": false,
+        "dev_dependency": false
+      },
+      "is_core_library": false
+    },
+    {
+      "id": "framers",
+      "name": "framers",
+      "description": "Interactive shell wrapper that renders VT output in a terminal frame",
+      "version": "0.1.1",
+      "created_at": "2026-12-15T17:32:35.98454Z",
+      "updated_at": "2026-12-15T18:22:40.135614Z",
+      "downloads": 2,
+      "recent_downloads": 2,
+      "categories": [],
       "ratatui_dependency": {
         "version": "unknown",
         "optional": false,
@@ -43307,6 +43594,24 @@
         "visualization"
       ],
       "repository": "https://github.com/raibid-labs/fusabi-tui",
+      "ratatui_dependency": {
+        "version": "unknown",
+        "optional": false,
+        "dev_dependency": false
+      },
+      "is_core_library": false
+    },
+    {
+      "id": "fusor-tui",
+      "name": "fusor-tui",
+      "description": "Interactive terminal interface for Fusor",
+      "version": "0.1.0",
+      "created_at": "2026-12-15T17:56:55.506674Z",
+      "updated_at": "2026-12-15T17:56:55.506674Z",
+      "downloads": 1,
+      "recent_downloads": 1,
+      "categories": [],
+      "repository": "https://github.com/ccf/fusor-code",
       "ratatui_dependency": {
         "version": "unknown",
         "optional": false,
@@ -45313,11 +45618,11 @@
       "id": "ghostlink-core",
       "name": "ghostlink-core",
       "description": "Core runtime primitives for Ghostlink, including planning, routing, health monitoring, and transport logic for distributed inference workloads.",
-      "version": "3.0.0",
+      "version": "3.0.1",
       "created_at": "2026-06-23T11:10:42.954592Z",
-      "updated_at": "2026-12-13T18:21:50.70749Z",
-      "downloads": 643,
-      "recent_downloads": 443,
+      "updated_at": "2026-12-15T21:04:50.366484Z",
+      "downloads": 645,
+      "recent_downloads": 445,
       "categories": [
         "asynchronous",
         "network-programming"
@@ -45687,11 +45992,11 @@
       "id": "gistui",
       "name": "gistui",
       "description": "A terminal UI for managing GitHub Gists",
-      "version": "0.25.2",
+      "version": "0.25.3",
       "created_at": "2026-06-14T10:05:34.974693Z",
-      "updated_at": "2026-12-11T15:33:55.559543Z",
-      "downloads": 509,
-      "recent_downloads": 137,
+      "updated_at": "2026-12-14T22:59:06.881893Z",
+      "downloads": 512,
+      "recent_downloads": 122,
       "categories": [
         "command-line-utilities"
       ],
@@ -47477,16 +47782,16 @@
       "id": "gitoui",
       "name": "gitoui",
       "description": "Say oui to the smoothest git terminal youser experience",
-      "version": "0.5.5",
+      "version": "0.5.6",
       "created_at": "2026-05-14T18:10:02.452903Z",
-      "updated_at": "2026-12-06T20:16:18.079997Z",
-      "downloads": 550,
-      "recent_downloads": 259,
+      "updated_at": "2026-12-15T12:36:18.028304Z",
+      "downloads": 567,
+      "recent_downloads": 262,
       "categories": [
         "command-line-utilities"
       ],
       "repository": "https://github.com/NayJi7/gitoui",
-      "homepage": "https://gitoui.nayji7.dev",
+      "homepage": "https://gitoui.nayji7.xyz",
       "ratatui_dependency": {
         "version": "unknown",
         "optional": false,
@@ -48168,6 +48473,27 @@
       "is_core_library": false
     },
     {
+      "id": "gkv",
+      "name": "gkv",
+      "description": "Read-only TUI bridging Google Cloud projects, GKE clusters and Artifact Registry image versions. Early demo: terminal shell only, data sources land in the next versions.",
+      "version": "0.3.0",
+      "created_at": "2026-12-14T17:45:04.590822Z",
+      "updated_at": "2026-12-14T21:01:39.668204Z",
+      "downloads": 8,
+      "recent_downloads": 8,
+      "categories": [
+        "command-line-utilities"
+      ],
+      "repository": "https://github.com/Red-CF/gkv",
+      "homepage": "https://github.com/Red-CF/gkv",
+      "ratatui_dependency": {
+        "version": "unknown",
+        "optional": false,
+        "dev_dependency": false
+      },
+      "is_core_library": false
+    },
+    {
       "id": "glab-feed",
       "name": "glab-feed",
       "description": "Live-updating TUI for GitLab merge requests via the glab CLI",
@@ -48512,11 +48838,11 @@
       "id": "glog-tui",
       "name": "glog-tui",
       "description": "An interactive git log and git show browser",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "created_at": "2026-09-03T20:49:52.701718Z",
-      "updated_at": "2026-12-13T12:59:27.176809Z",
-      "downloads": 372,
-      "recent_downloads": 312,
+      "updated_at": "2026-12-15T08:29:07.597408Z",
+      "downloads": 382,
+      "recent_downloads": 310,
       "categories": [
         "command-line-utilities",
         "development-tools"
@@ -49701,11 +50027,11 @@
       "id": "grad-cli",
       "name": "grad-cli",
       "description": "CLI for the Gradiated training and serving platform",
-      "version": "0.4.1",
+      "version": "0.5.0",
       "created_at": "2026-11-27T15:25:10.307652Z",
-      "updated_at": "2026-12-14T15:08:07.638717Z",
-      "downloads": 56,
-      "recent_downloads": 56,
+      "updated_at": "2026-12-15T21:03:33.180675Z",
+      "downloads": 62,
+      "recent_downloads": 62,
       "categories": [
         "command-line-utilities"
       ],
@@ -49833,11 +50159,11 @@
       "id": "granite-cli",
       "name": "granite-cli",
       "description": "CLI for discovering, configuring, and launching AI workflows powered by IBM Granite models.",
-      "version": "0.2.15",
-      "created_at": "2026-08-04T19:15:54.828800Z",
-      "updated_at": "2026-11-19T22:43:14.605130Z",
-      "downloads": 362,
-      "recent_downloads": 346,
+      "version": "0.2.16",
+      "created_at": "2026-08-04T19:15:54.8288Z",
+      "updated_at": "2026-12-15T20:12:48.250277Z",
+      "downloads": 367,
+      "recent_downloads": 217,
       "categories": [],
       "ratatui_dependency": {
         "version": "unknown",
@@ -49988,11 +50314,11 @@
       "id": "gravityfile-tui",
       "name": "gravityfile-tui",
       "description": "Terminal user interface for gravityfile",
-      "version": "0.4.2",
+      "version": "0.5.0",
       "created_at": "2025-12-09T18:20:04.573483Z",
-      "updated_at": "2026-11-18T14:23:36.106675Z",
-      "downloads": 525,
-      "recent_downloads": 144,
+      "updated_at": "2026-12-15T04:31:32.633773Z",
+      "downloads": 569,
+      "recent_downloads": 171,
       "categories": [],
       "repository": "https://github.com/epistates/gravityfile",
       "ratatui_dependency": {
@@ -50042,11 +50368,11 @@
       "id": "greengate-fleet",
       "name": "greengate-fleet",
       "description": "The amont fleet dashboard: see and repair hook coverage across many repositories",
-      "version": "6.19.0",
+      "version": "6.20.0",
       "created_at": "2026-11-10T16:13:34.571783Z",
-      "updated_at": "2026-12-13T14:22:53.040841Z",
-      "downloads": 308,
-      "recent_downloads": 308,
+      "updated_at": "2026-12-14T19:10:04.440768Z",
+      "downloads": 325,
+      "recent_downloads": 325,
       "categories": [
         "command-line-utilities",
         "development-tools"
@@ -50106,11 +50432,11 @@
       "id": "grh",
       "name": "grh",
       "description": "One command to install, audit and remove the Green Harness parts",
-      "version": "0.16.14",
+      "version": "0.16.15",
       "created_at": "2026-10-31T08:03:59.982144Z",
-      "updated_at": "2026-12-12T09:57:32.986401Z",
-      "downloads": 553,
-      "recent_downloads": 553,
+      "updated_at": "2026-12-15T01:56:08.462161Z",
+      "downloads": 555,
+      "recent_downloads": 555,
       "categories": [],
       "repository": "https://github.com/greenharness/grh",
       "ratatui_dependency": {
@@ -50208,11 +50534,11 @@
       "id": "grit-rs-tui",
       "name": "grit-rs-tui",
       "description": "Interactive TUI of grit-rs, as a UI plugin of grit-rs-core.",
-      "version": "4.2.0",
+      "version": "4.3.0",
       "created_at": "2026-12-11T02:01:41.679958Z",
-      "updated_at": "2026-12-14T02:29:03.976024Z",
-      "downloads": 70,
-      "recent_downloads": 70,
+      "updated_at": "2026-12-14T21:43:18.354882Z",
+      "downloads": 83,
+      "recent_downloads": 83,
       "categories": [],
       "repository": "https://github.com/Ciriol/grit-rs",
       "homepage": "https://github.com/Ciriol/grit-rs",
@@ -51568,11 +51894,11 @@
       "id": "hanafubuki-agent-tui",
       "name": "hanafubuki-agent-tui",
       "description": "The hanafubuki-agent terminal interface: the inline chat, its composer and its approval and question overlays",
-      "version": "0.23.2",
+      "version": "0.25.2",
       "created_at": "2026-11-09T05:47:51.25388Z",
-      "updated_at": "2026-12-13T17:32:18.061746Z",
-      "downloads": 678,
-      "recent_downloads": 678,
+      "updated_at": "2026-12-15T16:30:08.474443Z",
+      "downloads": 713,
+      "recent_downloads": 713,
       "categories": [],
       "repository": "https://github.com/licyk/hanafubuki-agent",
       "ratatui_dependency": {
@@ -51852,11 +52178,11 @@
       "id": "haryx",
       "name": "haryx",
       "description": "HaryX: a unified control center for AI coding accounts, usage and sessions",
-      "version": "0.4.0",
+      "version": "0.5.2",
       "created_at": "2026-12-01T11:01:48.028021Z",
-      "updated_at": "2026-12-14T12:06:11.493256Z",
-      "downloads": 42,
-      "recent_downloads": 42,
+      "updated_at": "2026-12-15T17:24:29.878876Z",
+      "downloads": 47,
+      "recent_downloads": 47,
       "categories": [
         "command-line-utilities",
         "development-tools"
@@ -52150,11 +52476,11 @@
       "id": "heatsync-tui",
       "name": "heatsync-tui",
       "description": "live multichat in the terminal — twitch, kick + youtube (read-only), real emotes, vim keys",
-      "version": "0.20.2",
+      "version": "0.20.4",
       "created_at": "2026-08-25T06:35:11.487199Z",
-      "updated_at": "2026-12-14T08:40:53.212224Z",
-      "downloads": 190,
-      "recent_downloads": 155,
+      "updated_at": "2026-12-15T18:04:14.048023Z",
+      "downloads": 195,
+      "recent_downloads": 158,
       "categories": [
         "command-line-utilities"
       ],
@@ -54532,15 +54858,15 @@
       "id": "hooklistener-cli",
       "name": "hooklistener-cli",
       "description": "A fast, terminal-based CLI for browsing webhooks, forwarding events, and exposing local servers",
-      "version": "1.13.1",
+      "version": "1.14.1",
       "created_at": "2026-02-09T08:13:31.170982Z",
-      "updated_at": "2026-10-30T08:31:11.035393Z",
-      "downloads": 610,
-      "recent_downloads": 173,
+      "updated_at": "2026-12-15T14:49:27.174158Z",
+      "downloads": 665,
+      "recent_downloads": 134,
       "categories": [
+        "command-line-utilities",
         "development-tools",
-        "web-programming",
-        "command-line-utilities"
+        "web-programming"
       ],
       "repository": "https://github.com/hooklistener/hooklistener-cli",
       "homepage": "https://hooklistener.com",
@@ -54660,11 +54986,11 @@
       "id": "hopback",
       "name": "hopback",
       "description": "Find, resume and fork coding-agent sessions across Claude Code, Codex and more",
-      "version": "0.2.2",
+      "version": "0.2.3",
       "created_at": "2026-11-13T19:55:13.72026Z",
-      "updated_at": "2026-12-14T01:39:32.629243Z",
-      "downloads": 15,
-      "recent_downloads": 15,
+      "updated_at": "2026-12-15T07:39:11.798176Z",
+      "downloads": 19,
+      "recent_downloads": 19,
       "categories": [
         "command-line-utilities",
         "development-tools"
@@ -54804,11 +55130,11 @@
       "id": "hotl",
       "name": "hotl",
       "description": "Human-on-the-loop terminal AI agent: steering TUI + headless mode, gated tools under a kernel sandbox floor, session resume, MCP/ACP, any Anthropic or OpenAI-compatible model — plus `hotl watch`, a tmux dashboard for the agents you already run.",
-      "version": "0.36.0",
+      "version": "0.38.0",
       "created_at": "2026-07-16T13:11:55.013593Z",
-      "updated_at": "2026-12-02T20:58:52.947333Z",
-      "downloads": 722,
-      "recent_downloads": 157,
+      "updated_at": "2026-12-15T17:34:35.850567Z",
+      "downloads": 726,
+      "recent_downloads": 133,
       "categories": [
         "command-line-utilities",
         "development-tools"
@@ -54827,11 +55153,11 @@
       "id": "hotl-theme",
       "name": "hotl-theme",
       "description": "Internal component of hotl - no semver promise; pin exact or don't depend. Shared theme model and terminal palette for hotl surfaces.",
-      "version": "0.36.0",
+      "version": "0.38.0",
       "created_at": "2026-07-21T19:51:58.757445Z",
-      "updated_at": "2026-12-02T20:58:36.110868Z",
-      "downloads": 1622,
-      "recent_downloads": 678,
+      "updated_at": "2026-12-15T17:34:18.972354Z",
+      "downloads": 1690,
+      "recent_downloads": 666,
       "categories": [
         "command-line-utilities"
       ],
@@ -54848,11 +55174,11 @@
       "id": "hotl-tui",
       "name": "hotl-tui",
       "description": "Internal component of hotl - no semver promise; pin exact or don't depend. Elm-style ratatui console (state, update, view) for the execute agent. Before 0.2.0 this crate name shipped hotl's watch/dashboard TUI (now hotl-watch-tui).",
-      "version": "0.36.0",
+      "version": "0.38.0",
       "created_at": "2026-07-16T13:11:46.560503Z",
-      "updated_at": "2026-12-02T20:58:47.061509Z",
-      "downloads": 976,
-      "recent_downloads": 261,
+      "updated_at": "2026-12-15T17:34:27.305608Z",
+      "downloads": 990,
+      "recent_downloads": 234,
       "categories": [
         "command-line-utilities"
       ],
@@ -54869,11 +55195,11 @@
       "id": "hotl-watch-tui",
       "name": "hotl-watch-tui",
       "description": "Internal component of hotl - no semver promise; pin exact or don't depend. Elm-style ratatui TUI (state, update, view) for hotl.",
-      "version": "0.36.0",
+      "version": "0.38.0",
       "created_at": "2026-07-21T20:34:30.950893Z",
-      "updated_at": "2026-12-02T20:58:44.218948Z",
-      "downloads": 832,
-      "recent_downloads": 248,
+      "updated_at": "2026-12-15T17:34:27.967856Z",
+      "downloads": 846,
+      "recent_downloads": 217,
       "categories": [
         "command-line-utilities"
       ],
@@ -55075,11 +55401,11 @@
       "id": "hrdr-editor",
       "name": "hrdr-editor",
       "description": "FSM-agnostic text-editor seam for hrdr, embedding the hjkl engine behind an EditorEngine trait.",
-      "version": "0.26.0",
+      "version": "0.26.1",
       "created_at": "2026-07-02T06:06:55.181206Z",
-      "updated_at": "2026-12-14T15:10:20.448391Z",
-      "downloads": 1661,
-      "recent_downloads": 451,
+      "updated_at": "2026-12-15T08:09:40.929274Z",
+      "downloads": 1681,
+      "recent_downloads": 471,
       "categories": [],
       "repository": "https://github.com/kryptic-sh/hrdr",
       "ratatui_dependency": {
@@ -55093,11 +55419,11 @@
       "id": "hrdr-tui",
       "name": "hrdr-tui",
       "description": "hrdr terminal UI — agent transcript + vim-keybound input pane (hjkl), live streaming.",
-      "version": "0.26.0",
+      "version": "0.26.1",
       "created_at": "2026-07-02T06:17:04.296341Z",
-      "updated_at": "2026-12-14T15:12:39.006857Z",
-      "downloads": 1366,
-      "recent_downloads": 327,
+      "updated_at": "2026-12-15T08:11:18.822104Z",
+      "downloads": 1379,
+      "recent_downloads": 340,
       "categories": [],
       "repository": "https://github.com/kryptic-sh/hrdr",
       "ratatui_dependency": {
@@ -55952,11 +56278,11 @@
       "id": "i18n_ui",
       "name": "i18n_ui",
       "description": "Terminal UI for translation progress with interactive concurrent panels and line-by-line fallback",
-      "version": "0.2.130",
+      "version": "0.2.132",
       "created_at": "2026-11-12T08:56:52.207504Z",
-      "updated_at": "2026-12-12T17:51:37.146778Z",
-      "downloads": 279,
-      "recent_downloads": 279,
+      "updated_at": "2026-12-15T04:32:21.334984Z",
+      "downloads": 297,
+      "recent_downloads": 297,
       "categories": [
         "command-line-interface"
       ],
@@ -56148,6 +56474,28 @@
       "is_core_library": false
     },
     {
+      "id": "ichnos-cli",
+      "name": "ichnos-cli",
+      "description": "Reports and a CI latency gate for QNX tracelogger traces",
+      "version": "0.1.0",
+      "created_at": "2026-12-15T09:50:37.902097Z",
+      "updated_at": "2026-12-15T09:50:37.902097Z",
+      "downloads": 2,
+      "recent_downloads": 2,
+      "categories": [
+        "command-line-utilities",
+        "development-tools::profiling"
+      ],
+      "repository": "https://github.com/alienx5499/Ichnos",
+      "homepage": "https://github.com/alienx5499/Ichnos",
+      "ratatui_dependency": {
+        "version": "unknown",
+        "optional": false,
+        "dev_dependency": false
+      },
+      "is_core_library": false
+    },
+    {
       "id": "ichoose",
       "name": "ichoose",
       "description": "Interactive terminal list selection (lib+bin)",
@@ -56229,11 +56577,11 @@
       "id": "ide",
       "name": "ide",
       "description": "Keyboard-only terminal workspace: your editor, git UI, dev servers and shells as tabs in one terminal",
-      "version": "0.6.1",
+      "version": "0.7.0",
       "created_at": "2026-11-28T01:24:35.640511Z",
-      "updated_at": "2026-12-04T21:12:12.755197Z",
-      "downloads": 31,
-      "recent_downloads": 31,
+      "updated_at": "2026-12-14T20:18:32.939758Z",
+      "downloads": 35,
+      "recent_downloads": 35,
       "categories": [
         "command-line-utilities",
         "development-tools"
@@ -56933,6 +57281,26 @@
       "is_core_library": false
     },
     {
+      "id": "imux-ctm",
+      "name": "imux-ctm",
+      "description": "ctm, the component tile manager: an i3-style tiling framework for terminal interfaces, with its chrome; a host registers components and ctm places them",
+      "version": "0.0.2",
+      "created_at": "2026-12-15T16:43:22.345308Z",
+      "updated_at": "2026-12-15T16:43:22.345308Z",
+      "downloads": 9,
+      "recent_downloads": 9,
+      "categories": [
+        "command-line-interface"
+      ],
+      "repository": "https://github.com/rangertaha/imux",
+      "ratatui_dependency": {
+        "version": "unknown",
+        "optional": false,
+        "dev_dependency": false
+      },
+      "is_core_library": false
+    },
+    {
       "id": "in-i",
       "name": "in-i",
       "description": "in i (ii): a keyboard-first terminal directory navigator with shell integration.",
@@ -57080,11 +57448,11 @@
       "id": "inferlab",
       "name": "inferlab",
       "description": "Reproducible LLM inference experiment harness: versioned workspaces, closed-loop serve/eval/bench recipes, runtime images, and file-first evidence.",
-      "version": "0.23.6",
+      "version": "0.23.7",
       "created_at": "2026-07-06T09:07:54.309778Z",
-      "updated_at": "2026-11-18T01:23:36.309294Z",
-      "downloads": 925,
-      "recent_downloads": 544,
+      "updated_at": "2026-12-15T11:10:33.15513Z",
+      "downloads": 1308,
+      "recent_downloads": 776,
       "categories": [
         "command-line-utilities",
         "science"
@@ -57224,14 +57592,14 @@
       "id": "inkhaven",
       "name": "inkhaven",
       "description": "Inkhaven — TUI literary work editor for Typst books",
-      "version": "3.21.0",
-      "created_at": "2026-05-20T20:55:36.183040Z",
-      "updated_at": "2026-11-11T05:45:53.715857Z",
-      "downloads": 4492,
-      "recent_downloads": 778,
+      "version": "3.22.0",
+      "created_at": "2026-05-20T20:55:36.18304Z",
+      "updated_at": "2026-12-15T00:09:46.093688Z",
+      "downloads": 4726,
+      "recent_downloads": 579,
       "categories": [
-        "text-editors",
         "command-line-utilities",
+        "text-editors",
         "text-processing"
       ],
       "repository": "https://github.com/vulogov/blackInkhaven",
@@ -57668,11 +58036,11 @@
       "id": "ipatool-rs",
       "name": "ipatool-rs",
       "description": "A terminal UI and CLI for searching, purchasing, and downloading iOS App Store IPA files.",
-      "version": "0.3.1",
+      "version": "0.4.0",
       "created_at": "2026-07-05T07:08:29.30188Z",
-      "updated_at": "2026-12-13T12:23:34.830404Z",
-      "downloads": 127,
-      "recent_downloads": 66,
+      "updated_at": "2026-12-15T02:03:50.902637Z",
+      "downloads": 135,
+      "recent_downloads": 74,
       "categories": [
         "command-line-interface",
         "command-line-utilities"
@@ -58247,11 +58615,11 @@
       "id": "irtt-rs",
       "name": "irtt-rs",
       "description": "IRTT-compatible client, TUI, and server applications",
-      "version": "0.11.0",
+      "version": "0.11.1",
       "created_at": "2026-08-20T05:18:05.748017Z",
-      "updated_at": "2026-12-14T16:48:03.232616Z",
-      "downloads": 162,
-      "recent_downloads": 107,
+      "updated_at": "2026-12-15T07:14:52.065233Z",
+      "downloads": 172,
+      "recent_downloads": 117,
       "categories": [
         "command-line-utilities",
         "network-programming"
@@ -58515,11 +58883,11 @@
       "id": "ivar",
       "name": "ivar",
       "description": "Multi-repo worktrees for coding agents: one feature across repos, on one branch, one PR per repo.",
-      "version": "0.24.0",
-      "created_at": "2026-08-18T00:15:52.072110Z",
-      "updated_at": "2026-12-08T18:56:18.324067Z",
-      "downloads": 750,
-      "recent_downloads": 470,
+      "version": "0.25.0",
+      "created_at": "2026-08-18T00:15:52.07211Z",
+      "updated_at": "2026-12-15T19:28:50.826405Z",
+      "downloads": 768,
+      "recent_downloads": 467,
       "categories": [
         "command-line-utilities",
         "development-tools"
@@ -61473,11 +61841,11 @@
       "id": "katui",
       "name": "katui",
       "description": "Graphics-first terminal UI engine: cell and pixel planes over the kitty graphics protocol",
-      "version": "0.5.0",
+      "version": "0.6.0",
       "created_at": "2026-11-15T20:04:43.289993Z",
-      "updated_at": "2026-11-25T10:45:31.968890Z",
-      "downloads": 335,
-      "recent_downloads": 335,
+      "updated_at": "2026-12-15T14:07:57.737608Z",
+      "downloads": 480,
+      "recent_downloads": 480,
       "categories": [
         "command-line-interface",
         "gui"
@@ -61494,11 +61862,11 @@
       "id": "katui-ratatui",
       "name": "katui-ratatui",
       "description": "Ratatui Backend implementation over the katui scene and presenters",
-      "version": "0.5.0",
+      "version": "0.6.0",
       "created_at": "2026-11-15T19:54:23.320409Z",
-      "updated_at": "2026-11-25T10:45:28.097061Z",
-      "downloads": 145,
-      "recent_downloads": 145,
+      "updated_at": "2026-12-15T14:07:54.592687Z",
+      "downloads": 160,
+      "recent_downloads": 160,
       "categories": [
         "command-line-interface",
         "gui"
@@ -62065,14 +62433,14 @@
       "id": "kelir",
       "name": "kelir",
       "description": "A small, steerable coding-agent harness",
-      "version": "0.1.0",
+      "version": "0.5.0",
       "created_at": "2026-11-21T07:39:09.772593Z",
-      "updated_at": "2026-11-21T07:39:09.772593Z",
-      "downloads": 0,
-      "recent_downloads": 0,
+      "updated_at": "2026-12-15T06:05:11.550086Z",
+      "downloads": 13,
+      "recent_downloads": 13,
       "categories": [
-        "development-tools",
-        "command-line-utilities"
+        "command-line-utilities",
+        "development-tools"
       ],
       "repository": "https://github.com/adhikasp/kelir",
       "homepage": "https://github.com/adhikasp/kelir",
@@ -62778,11 +63146,11 @@
       "id": "kiekin",
       "name": "kiekin",
       "description": "Terminal file viewer with preview, editor, bookmarks and history",
-      "version": "0.2.0",
+      "version": "0.3.0",
       "created_at": "2026-12-12T01:48:57.171802Z",
-      "updated_at": "2026-12-12T18:46:15.189245Z",
-      "downloads": 5,
-      "recent_downloads": 5,
+      "updated_at": "2026-12-15T17:36:36.025556Z",
+      "downloads": 10,
+      "recent_downloads": 10,
       "categories": [
         "command-line-utilities"
       ],
@@ -62862,11 +63230,11 @@
       "id": "kimun-notes",
       "name": "kimun-notes",
       "description": "A terminal-based notes application",
-      "version": "0.26.2",
+      "version": "0.27.0",
       "created_at": "2026-03-30T11:58:10.059625Z",
-      "updated_at": "2026-12-12T12:24:17.477692Z",
-      "downloads": 1681,
-      "recent_downloads": 506,
+      "updated_at": "2026-12-15T15:01:47.060378Z",
+      "downloads": 1701,
+      "recent_downloads": 520,
       "categories": [],
       "repository": "https://github.com/nico2sh/kimun",
       "ratatui_dependency": {
@@ -64266,11 +64634,11 @@
       "id": "kptui",
       "name": "kptui",
       "description": "Highly secure TUI password manager for KeePass KDBX files (+GUI)",
-      "version": "0.51.1",
+      "version": "0.52.1",
       "created_at": "2026-09-16T18:39:01.597141Z",
-      "updated_at": "2026-12-14T14:47:31.692731Z",
-      "downloads": 507,
-      "recent_downloads": 507,
+      "updated_at": "2026-12-15T07:11:22.576181Z",
+      "downloads": 514,
+      "recent_downloads": 505,
       "categories": [
         "command-line-utilities"
       ],
@@ -66197,6 +66565,27 @@
       "is_core_library": false
     },
     {
+      "id": "lazydeploy",
+      "name": "lazydeploy",
+      "description": "Local-first deployment operations cockpit for Vercel, Render, Fly.io, and Railway",
+      "version": "0.1.0",
+      "created_at": "2026-12-15T12:35:35.647918Z",
+      "updated_at": "2026-12-15T12:35:35.647918Z",
+      "downloads": 4,
+      "recent_downloads": 4,
+      "categories": [
+        "command-line-utilities",
+        "development-tools"
+      ],
+      "repository": "https://github.com/Biki-dev/lazydeploy",
+      "ratatui_dependency": {
+        "version": "unknown",
+        "optional": false,
+        "dev_dependency": false
+      },
+      "is_core_library": false
+    },
+    {
       "id": "lazydiff",
       "name": "lazydiff",
       "description": "A terminal based diff viewer",
@@ -66836,6 +67225,23 @@
       "is_core_library": false
     },
     {
+      "id": "lazytarget",
+      "name": "lazytarget",
+      "description": "a minimal tui for running targets without remembering flags",
+      "version": "0.1.0",
+      "created_at": "2026-12-15T16:03:48.419306Z",
+      "updated_at": "2026-12-15T16:03:48.419306Z",
+      "downloads": 1,
+      "recent_downloads": 1,
+      "categories": [],
+      "ratatui_dependency": {
+        "version": "unknown",
+        "optional": false,
+        "dev_dependency": false
+      },
+      "is_core_library": false
+    },
+    {
       "id": "lazytask",
       "name": "lazytask",
       "description": "A task manager built for AI coding agents — plain markdown files, strict CLI, keyboard-driven TUI",
@@ -66965,18 +67371,17 @@
       "id": "lazyxrp",
       "name": "lazyxrp",
       "description": "Terminal UI and CLI for the XRP Ledger: watch accounts, order books, NFTs and AMM pools; sign payments and DEX offers (simulate-first, mainnet guarded)",
-      "version": "0.11.0",
+      "version": "0.12.1",
       "created_at": "2026-05-11T13:44:39.054134Z",
-      "updated_at": "2026-12-07T17:10:09.646209Z",
-      "downloads": 765,
-      "recent_downloads": 328,
+      "updated_at": "2026-12-15T05:24:06.429429Z",
+      "downloads": 769,
+      "recent_downloads": 286,
       "categories": [
         "command-line-utilities",
         "cryptography::cryptocurrencies",
         "visualization"
       ],
       "repository": "https://github.com/boborder/lazyxrp",
-      "homepage": "https://github.com/boborder/lazyxrp",
       "documentation": "https://docs.rs/lazyxrp",
       "ratatui_dependency": {
         "version": "unknown",
@@ -69026,16 +69431,16 @@
       "id": "liven",
       "name": "liven",
       "description": "LIVEN is a fast, lightweight database built to capture, store, and stream data in real time.",
-      "version": "0.2.1",
+      "version": "0.2.2",
       "created_at": "2026-06-28T15:16:24.229373Z",
-      "updated_at": "2026-12-14T11:18:37.198366Z",
-      "downloads": 298,
-      "recent_downloads": 87,
+      "updated_at": "2026-12-15T15:52:07.98586Z",
+      "downloads": 301,
+      "recent_downloads": 90,
       "categories": [
-        "concurrency",
         "data-structures",
         "database-implementations",
-        "embedded"
+        "embedded",
+        "concurrency"
       ],
       "repository": "https://github.com/livendb/liven",
       "homepage": "https://livendb.com",
@@ -69483,11 +69888,11 @@
       "id": "llmserve",
       "name": "llmserve",
       "description": "TUI for serving local LLM models. Pick a model, pick a backend, serve it.",
-      "version": "0.0.7",
+      "version": "0.0.11",
       "created_at": "2026-03-22T16:08:51.394441Z",
-      "updated_at": "2026-04-12T20:20:58.403099Z",
-      "downloads": 124,
-      "recent_downloads": 124,
+      "updated_at": "2026-12-15T21:00:29.665214Z",
+      "downloads": 304,
+      "recent_downloads": 30,
       "categories": [
         "command-line-utilities"
       ],
@@ -71090,11 +71495,11 @@
       "id": "ltop",
       "name": "ltop",
       "description": "btop-styled TUI monitoring only local network, LAN neighbours and disk I/O",
-      "version": "0.2.13",
+      "version": "0.3.1",
       "created_at": "2026-10-21T11:16:34.505955Z",
-      "updated_at": "2026-10-31T11:53:53.352221Z",
-      "downloads": 173,
-      "recent_downloads": 173,
+      "updated_at": "2026-12-15T02:27:54.241776Z",
+      "downloads": 196,
+      "recent_downloads": 196,
       "categories": [],
       "repository": "https://github.com/uMaj35ty/ltop",
       "ratatui_dependency": {
@@ -72161,11 +72566,11 @@
       "id": "magi-code",
       "name": "magi-code",
       "description": "Repository-aware CLI coding agent for terminal work",
-      "version": "0.114.1",
+      "version": "0.116.0",
       "created_at": "2026-07-18T23:24:04.529045Z",
-      "updated_at": "2026-12-12T09:25:36.996551Z",
-      "downloads": 1675,
-      "recent_downloads": 1007,
+      "updated_at": "2026-12-15T11:22:39.842896Z",
+      "downloads": 1684,
+      "recent_downloads": 960,
       "categories": [
         "command-line-utilities",
         "development-tools"
@@ -72183,11 +72588,11 @@
       "id": "magi-rs",
       "name": "magi-rs",
       "description": "Magi Agent: a terminal AI assistant in Rust with sandboxed tool execution, OAuth login, and encrypted local memory (authenticated encryption with error-correcting FEC via the cryptovault crate).",
-      "version": "0.27.2",
+      "version": "0.28.0",
       "created_at": "2026-05-16T08:14:22.950964Z",
-      "updated_at": "2026-12-08T06:13:58.840527Z",
-      "downloads": 775,
-      "recent_downloads": 192,
+      "updated_at": "2026-12-14T22:30:31.749528Z",
+      "downloads": 777,
+      "recent_downloads": 184,
       "categories": [
         "command-line-utilities"
       ],
@@ -72895,11 +73300,11 @@
       "id": "mapache",
       "name": "mapache",
       "description": "Fast, secure, deduplicating, incremental backup tool",
-      "version": "0.9.3",
+      "version": "0.9.4",
       "created_at": "2026-08-01T00:04:30.90115Z",
-      "updated_at": "2026-12-11T23:45:06.009818Z",
-      "downloads": 95,
-      "recent_downloads": 76,
+      "updated_at": "2026-12-14T22:41:59.863941Z",
+      "downloads": 102,
+      "recent_downloads": 83,
       "categories": [
         "command-line-utilities",
         "filesystem"
@@ -73623,11 +74028,11 @@
       "id": "matrix-editor",
       "name": "matrix-editor",
       "description": "A mature intuitive terminal text editor built in rust + ratatui that aims to be somewhere between nano and vim, full mouse support, menus, a digital rain background and 900 themes.",
-      "version": "0.1.1",
+      "version": "0.1.2",
       "created_at": "2026-12-13T23:57:49.313053Z",
-      "updated_at": "2026-12-14T01:23:06.262661Z",
-      "downloads": 3,
-      "recent_downloads": 3,
+      "updated_at": "2026-12-14T17:57:33.877203Z",
+      "downloads": 7,
+      "recent_downloads": 7,
       "categories": [
         "command-line-utilities",
         "text-editors"
@@ -73807,11 +74212,11 @@
       "id": "maxicom",
       "name": "maxicom",
       "description": "A fast, modern serial terminal (minicom alternative) built with Rust and Ratatui",
-      "version": "0.1.7",
+      "version": "0.1.8",
       "created_at": "2026-11-06T00:06:19.135649Z",
-      "updated_at": "2026-12-06T14:40:08.903115Z",
-      "downloads": 95,
-      "recent_downloads": 95,
+      "updated_at": "2026-12-15T20:26:04.977771Z",
+      "downloads": 98,
+      "recent_downloads": 98,
       "categories": [
         "command-line-utilities",
         "development-tools::debugging",
@@ -74148,6 +74553,27 @@
         "development-tools"
       ],
       "repository": "https://github.com/Yaici-Yacine/mcp-logs.git",
+      "ratatui_dependency": {
+        "version": "unknown",
+        "optional": false,
+        "dev_dependency": false
+      },
+      "is_core_library": false
+    },
+    {
+      "id": "mcp-peek",
+      "name": "mcp-peek",
+      "description": "TUI, librería y servidor MCP para ver tokens, herramientas y costo estimado de tus sesiones de Claude Code",
+      "version": "0.7.0",
+      "created_at": "2026-12-15T12:14:48.195543Z",
+      "updated_at": "2026-12-15T17:03:35.733027Z",
+      "downloads": 20,
+      "recent_downloads": 20,
+      "categories": [
+        "command-line-utilities",
+        "development-tools"
+      ],
+      "repository": "https://github.com/polblancoo/mcp-peek",
       "ratatui_dependency": {
         "version": "unknown",
         "optional": false,
@@ -75211,6 +75637,27 @@
       "is_core_library": false
     },
     {
+      "id": "mediamill",
+      "name": "mediamill",
+      "description": "A terminal UI for converting and compressing videos and images",
+      "version": "0.2.0",
+      "created_at": "2026-12-15T17:29:31.339178Z",
+      "updated_at": "2026-12-15T18:57:28.658315Z",
+      "downloads": 2,
+      "recent_downloads": 2,
+      "categories": [
+        "command-line-utilities",
+        "multimedia::video"
+      ],
+      "repository": "https://github.com/aaaleid/mediamill",
+      "ratatui_dependency": {
+        "version": "unknown",
+        "optional": false,
+        "dev_dependency": false
+      },
+      "is_core_library": false
+    },
+    {
       "id": "mediavault-tui",
       "name": "mediavault-tui",
       "description": "TUI frontend for MediaVault — browse and manage your media library in the terminal",
@@ -75235,11 +75682,11 @@
       "id": "meerschaum-cli",
       "name": "meerschaum-cli",
       "description": "Internal crate of Meerschaum: the CLI library behind `mrsm` (clap CLI, shell, native actions); install `meerschaum`, not this crate",
-      "version": "5.2.8",
+      "version": "5.2.10",
       "created_at": "2026-10-19T16:33:32.430475Z",
-      "updated_at": "2026-12-14T16:27:05.600335Z",
-      "downloads": 906,
-      "recent_downloads": 906,
+      "updated_at": "2026-12-14T22:58:10.255366Z",
+      "downloads": 929,
+      "recent_downloads": 929,
       "categories": [
         "command-line-utilities",
         "database"
@@ -76452,11 +76899,11 @@
       "id": "mf-tui",
       "name": "mf-tui",
       "description": "Terminal observation of locally launched miniflow workflows",
-      "version": "0.1.2",
+      "version": "0.1.3",
       "created_at": "2026-12-06T05:29:50.742489Z",
-      "updated_at": "2026-12-14T04:39:21.116044Z",
-      "downloads": 27,
-      "recent_downloads": 27,
+      "updated_at": "2026-12-15T15:18:47.639806Z",
+      "downloads": 35,
+      "recent_downloads": 35,
       "categories": [],
       "repository": "https://github.com/linw1995/miniflow",
       "ratatui_dependency": {
@@ -77200,11 +77647,11 @@
       "id": "mind-cli",
       "name": "mind-cli",
       "description": "A manager for agent tooling (skills, agents, rules, commands, workflows, tools) that melds arbitrary git repos and links items into your agent directories.",
-      "version": "0.55.3",
+      "version": "0.56.0",
       "created_at": "2026-06-26T09:05:48.548604Z",
-      "updated_at": "2026-12-14T17:13:49.259004Z",
-      "downloads": 945,
-      "recent_downloads": 448,
+      "updated_at": "2026-12-15T01:10:05.822216Z",
+      "downloads": 954,
+      "recent_downloads": 457,
       "categories": [
         "command-line-utilities",
         "development-tools"
@@ -77223,11 +77670,11 @@
       "id": "mindfork",
       "name": "mindfork",
       "description": "A terminal AI chat written in Rust: local models via llama.cpp, or OpenAI, Anthropic, Gemini, Grok and OpenRouter in the cloud, with persistent memory, notes, RAG and tools.",
-      "version": "0.30.0",
-      "created_at": "2026-09-19T00:14:11.467200Z",
-      "updated_at": "2026-12-03T01:34:17.578936Z",
-      "downloads": 430,
-      "recent_downloads": 430,
+      "version": "0.31.0",
+      "created_at": "2026-09-19T00:14:11.4672Z",
+      "updated_at": "2026-12-15T11:37:35.031505Z",
+      "downloads": 432,
+      "recent_downloads": 432,
       "categories": [
         "command-line-utilities",
         "text-processing"
@@ -78480,11 +78927,11 @@
       "id": "mobius-cli",
       "name": "mobius-cli",
       "description": "The terminal client for a möbius gateway",
-      "version": "0.18.7",
+      "version": "0.18.8",
       "created_at": "2026-08-16T03:53:51.279494Z",
-      "updated_at": "2026-12-14T13:41:21.054888Z",
-      "downloads": 2292,
-      "recent_downloads": 1337,
+      "updated_at": "2026-12-15T03:52:10.85581Z",
+      "downloads": 2296,
+      "recent_downloads": 1294,
       "categories": [
         "command-line-utilities",
         "development-tools"
@@ -80795,11 +81242,11 @@
       "id": "muxox",
       "name": "muxox",
       "description": "A terminal-based service orchestrator and process multiplexer for development workflows",
-      "version": "1.9.7",
+      "version": "1.9.8",
       "created_at": "2026-08-04T22:05:54.936394Z",
-      "updated_at": "2026-12-08T03:25:30.883872Z",
-      "downloads": 298,
-      "recent_downloads": 199,
+      "updated_at": "2026-12-15T11:10:21.054969Z",
+      "downloads": 301,
+      "recent_downloads": 188,
       "categories": [
         "command-line-utilities",
         "development-tools"
@@ -81527,11 +81974,11 @@
       "id": "naspeed",
       "name": "naspeed",
       "description": "Transparent RUSTC_WRAPPER that caches registry crate artifacts once per volume and clones them copy-on-write into every target/ dir",
-      "version": "0.16.1",
+      "version": "0.16.2",
       "created_at": "2026-10-31T03:44:42.090725Z",
-      "updated_at": "2026-12-05T10:36:20.262291Z",
-      "downloads": 357,
-      "recent_downloads": 357,
+      "updated_at": "2026-12-15T06:09:37.766446Z",
+      "downloads": 369,
+      "recent_downloads": 369,
       "categories": [
         "caching",
         "development-tools::build-utils",
@@ -83284,11 +83731,11 @@
       "id": "nexql-mcp",
       "name": "nexql-mcp",
       "description": "Standalone Postgres MCP server — CLI, subcommands, wiring",
-      "version": "0.6.0",
+      "version": "0.7.2",
       "created_at": "2026-08-04T07:23:35.471907Z",
-      "updated_at": "2026-10-31T06:03:52.403821Z",
-      "downloads": 336,
-      "recent_downloads": 336,
+      "updated_at": "2026-12-15T12:27:45.134397Z",
+      "downloads": 371,
+      "recent_downloads": 35,
       "categories": [
         "command-line-utilities",
         "database"
@@ -84175,9 +84622,9 @@
       "description": "Terminal UI package manager for NixOS and Home Manager",
       "version": "0.5.5",
       "created_at": "2026-05-12T07:37:17.590122Z",
-      "updated_at": "2026-12-14T10:18:21.415706Z",
-      "downloads": 776,
-      "recent_downloads": 476,
+      "updated_at": "2026-12-15T08:03:31.310337Z",
+      "downloads": 783,
+      "recent_downloads": 461,
       "categories": [
         "command-line-utilities"
       ],
@@ -84581,11 +85028,11 @@
       "id": "node-app-build",
       "name": "node-app-build",
       "description": "Mini app developer CLI: scaffold, validate, package node-app-* Debian packages",
-      "version": "7.7.126",
+      "version": "7.7.133",
       "created_at": "2026-05-12T19:03:17.475988Z",
-      "updated_at": "2026-12-14T14:00:25.796777Z",
-      "downloads": 7298,
-      "recent_downloads": 5528,
+      "updated_at": "2026-12-15T19:20:34.218464Z",
+      "downloads": 7532,
+      "recent_downloads": 5723,
       "categories": [],
       "ratatui_dependency": {
         "version": "unknown",
@@ -85775,11 +86222,11 @@
       "id": "nudo",
       "name": "nudo",
       "description": "nudo, a to-do list that lives where you work: one per repo or directory, from the terminal and for AI agents.",
-      "version": "0.2.0",
+      "version": "0.3.0",
       "created_at": "2026-12-14T13:01:35.921179Z",
-      "updated_at": "2026-12-14T13:01:35.921179Z",
-      "downloads": 0,
-      "recent_downloads": 0,
+      "updated_at": "2026-12-15T20:01:17.959884Z",
+      "downloads": 3,
+      "recent_downloads": 3,
       "categories": [
         "command-line-utilities",
         "development-tools"
@@ -85797,11 +86244,11 @@
       "id": "nui-yalij",
       "name": "nui-yalij",
       "description": "Shared terminal sessions driven by KDL state and layered decoration",
-      "version": "0.13.5",
+      "version": "0.14.0",
       "created_at": "2026-11-06T19:14:26.451247Z",
-      "updated_at": "2026-12-13T20:40:11.244899Z",
-      "downloads": 98,
-      "recent_downloads": 98,
+      "updated_at": "2026-12-14T18:45:24.936654Z",
+      "downloads": 102,
+      "recent_downloads": 102,
       "categories": [
         "command-line-utilities"
       ],
@@ -88057,11 +88504,11 @@
       "id": "onerig",
       "name": "onerig",
       "description": "One rig for every agent harness: Claude Code plans and reviews, cheaper harnesses do the work.",
-      "version": "0.2.18",
+      "version": "0.2.34",
       "created_at": "2026-11-23T21:01:39.180087Z",
-      "updated_at": "2026-12-14T08:51:13.693511Z",
-      "downloads": 112,
-      "recent_downloads": 112,
+      "updated_at": "2026-12-15T21:16:39.877661Z",
+      "downloads": 141,
+      "recent_downloads": 141,
       "categories": [
         "command-line-utilities",
         "development-tools"
@@ -88961,11 +89408,11 @@
       "id": "openocd-cli",
       "name": "openocd-cli",
       "description": "ocdctl: a command line tool that controls OpenOCD through its Tcl-RPC interface",
-      "version": "0.2.1",
+      "version": "0.2.2",
       "created_at": "2026-11-30T16:29:43.931884Z",
-      "updated_at": "2026-12-01T11:39:07.315587Z",
-      "downloads": 6,
-      "recent_downloads": 6,
+      "updated_at": "2026-12-15T07:52:41.654652Z",
+      "downloads": 11,
+      "recent_downloads": 11,
       "categories": [
         "command-line-utilities",
         "development-tools::debugging",
@@ -90186,15 +90633,15 @@
       "id": "ostool",
       "name": "ostool",
       "description": "A tool for operating system development",
-      "version": "0.32.1",
+      "version": "0.33.0",
       "created_at": "2024-10-23T06:43:36.567584Z",
-      "updated_at": "2026-11-11T05:36:52.930022Z",
-      "downloads": 176799,
-      "recent_downloads": 36803,
+      "updated_at": "2026-12-15T07:58:03.463672Z",
+      "downloads": 191195,
+      "recent_downloads": 35228,
       "categories": [
+        "command-line-utilities",
         "development-tools",
-        "embedded",
-        "command-line-utilities"
+        "embedded"
       ],
       "repository": "https://github.com/drivercraft/ostool",
       "ratatui_dependency": {
@@ -90950,6 +91397,27 @@
       "repository": "https://github.com/cool-japan/oxilean",
       "homepage": "https://github.com/cool-japan/oxilean",
       "documentation": "https://docs.rs/oxilean-tui",
+      "ratatui_dependency": {
+        "version": "unknown",
+        "optional": false,
+        "dev_dependency": false
+      },
+      "is_core_library": false
+    },
+    {
+      "id": "oxillama-cli",
+      "name": "oxillama-cli",
+      "description": "Pure Rust LLM inference engine CLI — the sovereign alternative to llama.cpp",
+      "version": "0.1.5",
+      "created_at": "2026-04-15T07:52:40.341368Z",
+      "updated_at": "2026-12-15T01:27:04.017395Z",
+      "downloads": 120,
+      "recent_downloads": 21,
+      "categories": [
+        "command-line-utilities"
+      ],
+      "repository": "https://cooljapan.tech/license/oxillama/",
+      "homepage": "https://cooljapan.tech/license/oxillama/",
       "ratatui_dependency": {
         "version": "unknown",
         "optional": false,
@@ -92111,11 +92579,11 @@
       "id": "paping",
       "name": "paping",
       "description": "TCP port ping: a modern, drop-in compatible rewrite of paping",
-      "version": "0.1.1",
+      "version": "0.1.2",
       "created_at": "2026-10-27T00:00:58.059658Z",
-      "updated_at": "2026-12-14T01:14:23.744893Z",
-      "downloads": 16,
-      "recent_downloads": 16,
+      "updated_at": "2026-12-14T19:08:56.352028Z",
+      "downloads": 19,
+      "recent_downloads": 19,
       "categories": [
         "command-line-utilities",
         "network-programming"
@@ -92190,11 +92658,11 @@
       "id": "par-mux",
       "name": "par-mux",
       "description": "par-mux terminal multiplexer: tmux control-mode daemon, session tree, persistence, and attach client for par-term-emu-core",
-      "version": "0.99.0",
+      "version": "0.100.1",
       "created_at": "2026-10-09T19:21:03.170299Z",
-      "updated_at": "2026-12-13T06:30:09.408375Z",
-      "downloads": 2067,
-      "recent_downloads": 2067,
+      "updated_at": "2026-12-15T02:03:23.206603Z",
+      "downloads": 2127,
+      "recent_downloads": 2127,
       "categories": [
         "command-line-utilities",
         "development-tools"
@@ -93028,11 +93496,11 @@
       "id": "pearl-keys-playground",
       "name": "pearl-keys-playground",
       "description": "Try pearl's vim and emacs keys in a live terminal.",
-      "version": "0.1.6",
+      "version": "0.1.8",
       "created_at": "2026-12-12T18:27:29.619622Z",
-      "updated_at": "2026-12-14T12:38:40.52817Z",
-      "downloads": 7,
-      "recent_downloads": 7,
+      "updated_at": "2026-12-15T07:58:34.095491Z",
+      "downloads": 13,
+      "recent_downloads": 13,
       "categories": [
         "command-line-utilities"
       ],
@@ -93048,11 +93516,11 @@
       "id": "pearl-tui",
       "name": "pearl-tui",
       "description": "The flow surface: a single-focus flat view over the task tree.",
-      "version": "0.3.7",
+      "version": "0.6.0",
       "created_at": "2026-12-13T02:01:50.347897Z",
-      "updated_at": "2026-12-14T12:12:56.329643Z",
-      "downloads": 30,
-      "recent_downloads": 30,
+      "updated_at": "2026-12-15T18:30:58.901346Z",
+      "downloads": 58,
+      "recent_downloads": 58,
       "categories": [
         "development-tools"
       ],
@@ -95046,11 +95514,11 @@
       "id": "pitchfork-cli",
       "name": "pitchfork-cli",
       "description": "Daemons with DX",
-      "version": "2.38.0",
-      "created_at": "2024-12-06T15:53:30.722180Z",
-      "updated_at": "2026-12-07T23:26:50.653316Z",
-      "downloads": 7888,
-      "recent_downloads": 930,
+      "version": "2.39.0",
+      "created_at": "2024-12-06T15:53:30.72218Z",
+      "updated_at": "2026-12-15T07:10:28.164542Z",
+      "downloads": 7996,
+      "recent_downloads": 983,
       "categories": [],
       "repository": "https://github.com/jdx/pitchfork",
       "homepage": "https://pitchfork.jdx.dev",
@@ -95229,12 +95697,12 @@
     {
       "id": "pixtuoid",
       "name": "pixtuoid",
-      "description": "Terminal pixel-art office for AI coding agents",
-      "version": "0.23.0",
+      "description": "A cozy pixel office where your AI coding agents come to life.",
+      "version": "0.24.0",
       "created_at": "2026-05-27T21:46:15.551593Z",
-      "updated_at": "2026-11-13T06:59:56.908345Z",
-      "downloads": 484,
-      "recent_downloads": 132,
+      "updated_at": "2026-12-15T19:18:25.21292Z",
+      "downloads": 605,
+      "recent_downloads": 210,
       "categories": [
         "command-line-utilities",
         "visualization"
@@ -95418,11 +95886,11 @@
       "id": "plannotator-tui",
       "name": "plannotator-tui",
       "description": "Annotate Markdown in the terminal - standalone, and as a Herdr plugin.",
-      "version": "0.23.0",
+      "version": "0.24.0",
       "created_at": "2026-08-28T18:32:08.123087Z",
-      "updated_at": "2026-12-12T18:54:40.517922Z",
-      "downloads": 1029,
-      "recent_downloads": 801,
+      "updated_at": "2026-12-15T15:44:11.500273Z",
+      "downloads": 1043,
+      "recent_downloads": 802,
       "categories": [
         "command-line-utilities",
         "text-processing"
@@ -96189,11 +96657,11 @@
       "id": "pnm-cli",
       "name": "pnm-cli",
       "description": "CLI Tool for managing a personal Verifiable Trust Agent",
-      "version": "0.82.0",
+      "version": "0.83.0",
       "created_at": "2026-03-29T10:52:32.191466Z",
-      "updated_at": "2026-12-14T12:13:00.548863Z",
-      "downloads": 4110,
-      "recent_downloads": 2462,
+      "updated_at": "2026-12-15T14:50:31.75892Z",
+      "downloads": 4149,
+      "recent_downloads": 2448,
       "categories": [],
       "repository": "https://github.com/OpenVTC/verifiable-trust-infrastructure",
       "ratatui_dependency": {
@@ -96270,11 +96738,11 @@
       "id": "podbag",
       "name": "podbag",
       "description": "A container engine with no daemon, in one static binary, that stores images file by file",
-      "version": "0.6.0",
+      "version": "0.6.1",
       "created_at": "2026-11-19T18:15:24.570028Z",
-      "updated_at": "2026-12-08T20:57:02.365936Z",
-      "downloads": 66,
-      "recent_downloads": 66,
+      "updated_at": "2026-12-15T05:28:53.944439Z",
+      "downloads": 72,
+      "recent_downloads": 72,
       "categories": [
         "command-line-utilities",
         "virtualization"
@@ -97529,11 +97997,11 @@
       "id": "posthog-cli",
       "name": "posthog-cli",
       "description": "The command line interface for PostHog 🦔",
-      "version": "0.20.2",
+      "version": "0.20.3",
       "created_at": "2025-03-03T17:44:13.350861Z",
-      "updated_at": "2026-11-30T08:45:48.518045Z",
-      "downloads": 6179,
-      "recent_downloads": 232,
+      "updated_at": "2026-12-15T21:00:00.628857Z",
+      "downloads": 6189,
+      "recent_downloads": 239,
       "categories": [],
       "repository": "https://github.com/PostHog/posthog",
       "homepage": "https://posthog.com",
@@ -99583,14 +100051,14 @@
       "id": "prq",
       "name": "prq",
       "description": "pull request queue",
-      "version": "0.4.1",
+      "version": "0.6.0",
       "created_at": "2026-11-29T23:16:43.178873Z",
-      "updated_at": "2026-12-01T16:52:19.220758Z",
-      "downloads": 10,
-      "recent_downloads": 10,
+      "updated_at": "2026-12-15T13:03:30.903482Z",
+      "downloads": 13,
+      "recent_downloads": 13,
       "categories": [
-        "development-tools",
-        "command-line-utilities"
+        "command-line-utilities",
+        "development-tools"
       ],
       "repository": "https://git.marcel.cool/prq",
       "ratatui_dependency": {
@@ -99946,15 +100414,15 @@
       "id": "pstsmith",
       "name": "pstsmith",
       "description": "Read, create and append PST files in pure Rust, without Outlook",
-      "version": "0.1.0",
+      "version": "0.1.2",
       "created_at": "2026-11-06T13:46:18.838011Z",
-      "updated_at": "2026-11-06T13:46:18.838011Z",
-      "downloads": 13,
-      "recent_downloads": 13,
+      "updated_at": "2026-12-14T23:25:37.327791Z",
+      "downloads": 2294,
+      "recent_downloads": 2294,
       "categories": [
+        "email",
         "encoding",
-        "parser-implementations",
-        "email"
+        "parser-implementations"
       ],
       "repository": "https://github.com/baozdemir/pstsmith",
       "homepage": "https://github.com/baozdemir/pstsmith",
@@ -101286,11 +101754,11 @@
       "id": "quadraui",
       "name": "quadraui",
       "description": "Cross-platform Rust UI toolkit: write one AppLogic and run it unmodified on TUI, GTK4 (Linux), macOS, and Windows backends",
-      "version": "0.19.0",
+      "version": "0.20.0",
       "created_at": "2026-10-08T01:55:51.809528Z",
-      "updated_at": "2026-12-14T06:33:21.012068Z",
-      "downloads": 3422,
-      "recent_downloads": 3422,
+      "updated_at": "2026-12-15T03:55:51.637991Z",
+      "downloads": 3449,
+      "recent_downloads": 3449,
       "categories": [
         "command-line-interface",
         "gui"
@@ -101308,11 +101776,11 @@
       "id": "quadraui-binding-core",
       "name": "quadraui-binding-core",
       "description": "Language-neutral interaction wiring (hit testing, semantic event synthesis, text-input/drag controllers, the retained descriptor model, the event -> hit -> semantic -> render engine, and render->frame assembly) shared by every native quadraui binding. Carries no language-specific dependency -- a binding crate (quadraui-py today, quadraui-node next) supplies only descriptor decode and a callback boundary around this engine.",
-      "version": "0.19.0",
+      "version": "0.20.0",
       "created_at": "2026-11-30T17:24:05.981205Z",
-      "updated_at": "2026-12-14T06:34:27.308551Z",
-      "downloads": 149,
-      "recent_downloads": 149,
+      "updated_at": "2026-12-15T03:57:05.413762Z",
+      "downloads": 156,
+      "recent_downloads": 156,
       "categories": [
         "api-bindings",
         "gui"
@@ -102317,11 +102785,11 @@
       "id": "radioglobe",
       "name": "radioglobe",
       "description": "Interactive world map explorer and live radio streaming player for your terminal",
-      "version": "0.1.1",
+      "version": "0.1.2",
       "created_at": "2026-11-04T02:33:03.036475Z",
-      "updated_at": "2026-12-01T01:05:55.321799Z",
-      "downloads": 15,
-      "recent_downloads": 15,
+      "updated_at": "2026-12-15T02:06:43.731306Z",
+      "downloads": 18,
+      "recent_downloads": 18,
       "categories": [
         "command-line-utilities",
         "multimedia::audio"
@@ -102498,11 +102966,11 @@
       "id": "railwayapp",
       "name": "railwayapp",
       "description": "Interact with Railway via CLI",
-      "version": "5.81.1",
+      "version": "5.89.2",
       "created_at": "2023-02-18T01:14:12.10699Z",
-      "updated_at": "2026-12-12T05:07:16.919016Z",
-      "downloads": 103815,
-      "recent_downloads": 1507,
+      "updated_at": "2026-12-15T20:00:33.784547Z",
+      "downloads": 103856,
+      "recent_downloads": 1451,
       "categories": [],
       "repository": "https://github.com/railwayapp/cli",
       "homepage": "https://github.com/railwayapp/cli",
@@ -104546,9 +105014,9 @@
       "description": "An image widget for ratatui, supporting sixels, kitty, iterm2, and unicode-halfblocks",
       "version": "12.0.0",
       "created_at": "2023-09-17T11:11:09.663522Z",
-      "updated_at": "2026-12-12T11:09:19.20521Z",
-      "downloads": 1872794,
-      "recent_downloads": 1036223,
+      "updated_at": "2026-12-15T15:56:55.468515Z",
+      "downloads": 1913581,
+      "recent_downloads": 1059035,
       "categories": [],
       "repository": "https://github.com/ratatui/ratatui-image",
       "ratatui_dependency": {
@@ -104933,12 +105401,12 @@
     {
       "id": "ratatui-shader",
       "name": "ratatui-shader",
-      "description": "offscreen wgpu wgsl fragment shader widget for ratatui using 60 fps true-color half-blocks",
-      "version": "0.1.0",
+      "description": "offscreen wgpu wgsl fragment shader widget for ratatui, blitted as true-color half-blocks",
+      "version": "0.2.0",
       "created_at": "2026-12-12T17:02:17.262134Z",
-      "updated_at": "2026-12-12T17:02:17.262134Z",
-      "downloads": 1,
-      "recent_downloads": 1,
+      "updated_at": "2026-12-15T12:18:30.124158Z",
+      "downloads": 3,
+      "recent_downloads": 3,
       "categories": [
         "command-line-interface",
         "graphics",
@@ -107888,11 +108356,11 @@
       "id": "reflex-search",
       "name": "reflex-search",
       "description": "A local-first, structure-aware code search engine for AI agents",
-      "version": "2.8.1",
+      "version": "2.8.2",
       "created_at": "2025-11-05T05:33:40.146896Z",
-      "updated_at": "2026-12-14T02:55:55.189499Z",
-      "downloads": 1334,
-      "recent_downloads": 370,
+      "updated_at": "2026-12-14T21:09:56.673978Z",
+      "downloads": 1340,
+      "recent_downloads": 376,
       "categories": [],
       "repository": "https://github.com/reflex-search/reflex",
       "homepage": "https://github.com/reflex-search/reflex",
@@ -109620,11 +110088,11 @@
       "id": "rez-next",
       "name": "rez-next",
       "description": "Next-generation Rez package manager written in Rust",
-      "version": "0.4.2",
-      "created_at": "2026-04-07T09:32:33.915330Z",
-      "updated_at": "2026-12-02T21:36:57.201497Z",
-      "downloads": 101,
-      "recent_downloads": 81,
+      "version": "0.4.3",
+      "created_at": "2026-04-07T09:32:33.91533Z",
+      "updated_at": "2026-12-15T10:12:58.168171Z",
+      "downloads": 104,
+      "recent_downloads": 83,
       "categories": [
         "development-tools"
       ],
@@ -109834,11 +110302,11 @@
       "id": "rho-coding-agent",
       "name": "rho-coding-agent",
       "description": "A fast Rust agent harness with a small footprint and opinionated defaults",
-      "version": "3.22.0",
+      "version": "3.23.0",
       "created_at": "2026-06-22T00:22:02.775743Z",
-      "updated_at": "2026-12-13T15:27:26.691306Z",
-      "downloads": 3232,
-      "recent_downloads": 669,
+      "updated_at": "2026-12-14T21:36:49.771672Z",
+      "downloads": 3236,
+      "recent_downloads": 671,
       "categories": [],
       "repository": "https://github.com/matthewyjiang/rho",
       "ratatui_dependency": {
@@ -110634,6 +111102,27 @@
       "is_core_library": false
     },
     {
+      "id": "rite-chat",
+      "name": "rite-chat",
+      "description": "Chat-oriented coordination for AI coding agents: channels, claims and hooks over an append-only log",
+      "version": "0.37.1",
+      "created_at": "2026-12-15T06:05:32.269469Z",
+      "updated_at": "2026-12-15T07:10:33.70578Z",
+      "downloads": 7,
+      "recent_downloads": 7,
+      "categories": [
+        "command-line-utilities",
+        "development-tools"
+      ],
+      "repository": "https://github.com/bobisme/rite",
+      "ratatui_dependency": {
+        "version": "unknown",
+        "optional": false,
+        "dev_dependency": false
+      },
+      "is_core_library": false
+    },
+    {
       "id": "rite-tui",
       "name": "rite-tui",
       "description": "Interactive terminal frontend for Rite ceremonies (internal to the `rite` CLI; no stable API)",
@@ -110733,11 +111222,11 @@
       "id": "rkat-tui",
       "name": "rkat-tui",
       "description": "Interactive terminal coding harness on the Meerkat agent platform, with an auto-mode approval model",
-      "version": "0.1.21",
+      "version": "0.1.22",
       "created_at": "2026-11-12T05:56:01.557163Z",
-      "updated_at": "2026-12-14T14:15:16.783906Z",
-      "downloads": 312,
-      "recent_downloads": 312,
+      "updated_at": "2026-12-15T16:19:06.230957Z",
+      "downloads": 320,
+      "recent_downloads": 320,
       "categories": [
         "command-line-utilities"
       ],
@@ -111182,11 +111671,11 @@
       "id": "rmut",
       "name": "rmut",
       "description": "A fast, keyboard-first mail client for the terminal: threads, search, PGP, IMAP with push, Markdown compose and undo, on mutt's keys",
-      "version": "2.49.3",
+      "version": "2.52.0",
       "created_at": "2026-08-27T16:38:34.261659Z",
-      "updated_at": "2026-12-13T20:03:52.078797Z",
-      "downloads": 800,
-      "recent_downloads": 629,
+      "updated_at": "2026-12-15T17:27:23.22792Z",
+      "downloads": 813,
+      "recent_downloads": 638,
       "categories": [
         "command-line-utilities",
         "email"
@@ -111347,11 +111836,11 @@
       "id": "robot-overlord-tui",
       "name": "robot-overlord-tui",
       "description": "rlord (Robot Overlord) internals: the terminal UI. Not a stable API.",
-      "version": "1.26.2",
+      "version": "1.28.0",
       "created_at": "2026-11-17T22:08:59.209104Z",
-      "updated_at": "2026-12-11T04:13:44.45461Z",
-      "downloads": 423,
-      "recent_downloads": 423,
+      "updated_at": "2026-12-15T19:25:24.759048Z",
+      "downloads": 432,
+      "recent_downloads": 432,
       "categories": [],
       "repository": "https://github.com/robot-lord/robot-overlord",
       "homepage": "https://github.com/robot-lord/robot-overlord",
@@ -112140,11 +112629,11 @@
       "id": "routwatch",
       "name": "routwatch",
       "description": "Huawei LTE/5G CPE manager in the terminal - live signal, traffic, clients, bands and DNS",
-      "version": "0.12.0",
+      "version": "0.13.0",
       "created_at": "2026-12-03T15:36:47.13491Z",
-      "updated_at": "2026-12-14T08:39:47.475909Z",
-      "downloads": 25,
-      "recent_downloads": 25,
+      "updated_at": "2026-12-15T16:11:28.606691Z",
+      "downloads": 27,
+      "recent_downloads": 27,
       "categories": [
         "command-line-utilities"
       ],
@@ -112486,6 +112975,29 @@
         "simulation"
       ],
       "repository": "https://github.com/Chaiminit/rpte",
+      "ratatui_dependency": {
+        "version": "unknown",
+        "optional": false,
+        "dev_dependency": false
+      },
+      "is_core_library": false
+    },
+    {
+      "id": "rqm",
+      "name": "rqm",
+      "description": "ReQuirement Manager: a local, deterministic requirements tool where verified is computed from evidence",
+      "version": "0.3.0",
+      "created_at": "2026-10-29T21:08:12.349565Z",
+      "updated_at": "2026-12-14T18:02:04.027563Z",
+      "downloads": 45,
+      "recent_downloads": 45,
+      "categories": [
+        "command-line-utilities",
+        "development-tools"
+      ],
+      "repository": "https://gitlab.com/cyloncore/rqm",
+      "homepage": "https://cyloncore.com/",
+      "documentation": "https://cyloncore.com/documentation/rqm/",
       "ratatui_dependency": {
         "version": "unknown",
         "optional": false,
@@ -113238,6 +113750,26 @@
       "is_core_library": false
     },
     {
+      "id": "rsvp-tui",
+      "name": "rsvp-tui",
+      "description": "RSVP speed reader with a TUI and CLI",
+      "version": "0.1.3",
+      "created_at": "2026-12-15T12:08:50.635196Z",
+      "updated_at": "2026-12-15T12:35:20.64272Z",
+      "downloads": 7,
+      "recent_downloads": 7,
+      "categories": [
+        "command-line-utilities"
+      ],
+      "repository": "https://github.com/performativechud/rsvp-tui",
+      "ratatui_dependency": {
+        "version": "unknown",
+        "optional": false,
+        "dev_dependency": false
+      },
+      "is_core_library": false
+    },
+    {
       "id": "rswfn",
       "name": "rswfn",
       "description": "A wavefunction analysis library and command-line tool for quantum chemistry",
@@ -113318,6 +113850,26 @@
       "recent_downloads": 63,
       "categories": [],
       "repository": "https://github.com/StepfenShawn/rsysfetch",
+      "ratatui_dependency": {
+        "version": "unknown",
+        "optional": false,
+        "dev_dependency": false
+      },
+      "is_core_library": false
+    },
+    {
+      "id": "rt_sonic",
+      "name": "rt_sonic",
+      "description": "Real-time tempo and beat tracking from an audio input: BPM, beat phase and beat count, for light shows and sequencers that follow the music.",
+      "version": "0.1.0",
+      "created_at": "2026-12-15T15:48:03.751557Z",
+      "updated_at": "2026-12-15T15:48:03.751557Z",
+      "downloads": 2,
+      "recent_downloads": 2,
+      "categories": [
+        "multimedia::audio"
+      ],
+      "repository": "https://github.com/MF-Room/rt_sonic",
       "ratatui_dependency": {
         "version": "unknown",
         "optional": false,
@@ -115140,11 +115692,11 @@
       "id": "rusticity",
       "name": "rusticity",
       "description": "A snappy terminal UI for AWS written in Rust",
-      "version": "0.1.24",
+      "version": "0.1.26",
       "created_at": "2025-11-20T17:26:28.603792Z",
-      "updated_at": "2026-12-14T02:20:29.45997Z",
-      "downloads": 310,
-      "recent_downloads": 105,
+      "updated_at": "2026-12-15T19:09:10.324641Z",
+      "downloads": 312,
+      "recent_downloads": 107,
       "categories": [
         "command-line-interface"
       ],
@@ -115161,11 +115713,11 @@
       "id": "rusticity-term",
       "name": "rusticity-term",
       "description": "Terminal UI components for Rusticity",
-      "version": "0.1.24",
+      "version": "0.1.26",
       "created_at": "2025-11-20T17:24:21.002918Z",
-      "updated_at": "2026-12-14T02:12:52.431064Z",
-      "downloads": 621,
-      "recent_downloads": 240,
+      "updated_at": "2026-12-15T15:26:05.610346Z",
+      "downloads": 633,
+      "recent_downloads": 252,
       "categories": [],
       "ratatui_dependency": {
         "version": "unknown",
@@ -116048,11 +116600,11 @@
       "id": "rvoip-sip",
       "name": "rvoip-sip",
       "description": "SIP umbrella for RVoIP: api/* (UnifiedCoordinator, StreamPeer, CallbackPeer, Endpoint), server/* (B2BUA helpers), adapter/* (rvoip-core::ConnectionAdapter impl)",
-      "version": "0.5.9",
+      "version": "0.5.10",
       "created_at": "2026-06-03T08:14:51.582997Z",
-      "updated_at": "2026-12-13T09:41:37.826904Z",
-      "downloads": 2377,
-      "recent_downloads": 1153,
+      "updated_at": "2026-12-14T20:59:57.589309Z",
+      "downloads": 2428,
+      "recent_downloads": 1194,
       "categories": [
         "multimedia",
         "network-programming",
@@ -116671,11 +117223,11 @@
       "id": "sakanacode",
       "name": "sakanacode",
       "description": "Sakana Code CLI; highly extensible coding agent.",
-      "version": "0.2.0",
+      "version": "0.2.1",
       "created_at": "2026-12-08T09:59:11.401512Z",
-      "updated_at": "2026-12-14T14:49:24.911183Z",
-      "downloads": 4,
-      "recent_downloads": 4,
+      "updated_at": "2026-12-15T00:38:35.02492Z",
+      "downloads": 34,
+      "recent_downloads": 34,
       "categories": [
         "artificial-intelligence",
         "command-line-utilities",
@@ -118616,11 +119168,11 @@
       "id": "sct-rs",
       "name": "sct-rs",
       "description": "Local-first SNOMED CT toolchain: RF2 → NDJSON, SQLite, Parquet, Markdown, Arrow embeddings, and MCP server",
-      "version": "0.30.0",
+      "version": "0.31.0",
       "created_at": "2026-03-31T22:21:21.795165Z",
-      "updated_at": "2026-11-22T16:41:45.613062Z",
-      "downloads": 1049,
-      "recent_downloads": 190,
+      "updated_at": "2026-12-15T03:27:59.374781Z",
+      "downloads": 1055,
+      "recent_downloads": 155,
       "categories": [
         "command-line-utilities",
         "science"
@@ -118751,11 +119303,11 @@
       "id": "sdctl",
       "name": "sdctl",
       "description": "An easy-to-use TUI for managing systemd units",
-      "version": "0.1.4",
+      "version": "0.1.5",
       "created_at": "2026-05-18T20:13:26.526357Z",
-      "updated_at": "2026-07-15T16:43:26.290024Z",
-      "downloads": 97,
-      "recent_downloads": 97,
+      "updated_at": "2026-12-14T18:39:16.120373Z",
+      "downloads": 133,
+      "recent_downloads": 17,
       "categories": [
         "command-line-utilities"
       ],
@@ -118903,6 +119455,28 @@
       ],
       "repository": "https://github.com/AnakTeka/seagents",
       "homepage": "https://github.com/AnakTeka/seagents",
+      "ratatui_dependency": {
+        "version": "unknown",
+        "optional": false,
+        "dev_dependency": false
+      },
+      "is_core_library": false
+    },
+    {
+      "id": "seamdiff",
+      "name": "seamdiff",
+      "description": "Side-by-side git diff for the terminal: a file tree and two editors joined by curved bands, no filler lines. Runs as a herdr plugin.",
+      "version": "0.4.0",
+      "created_at": "2026-12-15T12:20:09.796108Z",
+      "updated_at": "2026-12-15T18:12:19.941477Z",
+      "downloads": 4,
+      "recent_downloads": 4,
+      "categories": [
+        "command-line-utilities",
+        "development-tools",
+        "text-processing"
+      ],
+      "repository": "https://github.com/Neeeek/herdr-seamdiff",
       "ratatui_dependency": {
         "version": "unknown",
         "optional": false,
@@ -119738,11 +120312,11 @@
       "id": "serie",
       "name": "serie",
       "description": "A rich git commit graph in your terminal, like magic",
-      "version": "0.11.2",
+      "version": "0.11.3",
       "created_at": "2024-07-28T07:52:09.973102Z",
-      "updated_at": "2026-12-13T08:22:54.260997Z",
-      "downloads": 22397,
-      "recent_downloads": 1195,
+      "updated_at": "2026-12-15T13:43:16.185863Z",
+      "downloads": 22453,
+      "recent_downloads": 1238,
       "categories": [
         "command-line-utilities"
       ],
@@ -122311,11 +122885,11 @@
       "id": "sipnab",
       "name": "sipnab",
       "description": "SIP & RTP capture, analysis, and security tool",
-      "version": "0.5.291",
+      "version": "0.5.293",
       "created_at": "2026-09-18T17:15:56.099781Z",
-      "updated_at": "2026-12-14T11:16:47.306504Z",
-      "downloads": 1211,
-      "recent_downloads": 1211,
+      "updated_at": "2026-12-15T05:39:57.238825Z",
+      "downloads": 1222,
+      "recent_downloads": 1222,
       "categories": [
         "command-line-utilities",
         "network-programming"
@@ -122783,6 +123357,27 @@
       "is_core_library": false
     },
     {
+      "id": "skopos-tui",
+      "name": "skopos-tui",
+      "description": "TUI viewer for live Claude Code tool calls: readable output, pipelines, JSON, diffs, subagents",
+      "version": "0.4.0",
+      "created_at": "2026-12-14T22:32:19.633148Z",
+      "updated_at": "2026-12-14T22:32:19.633148Z",
+      "downloads": 2,
+      "recent_downloads": 2,
+      "categories": [
+        "command-line-utilities",
+        "development-tools"
+      ],
+      "repository": "https://github.com/DoffuXx/skopos",
+      "ratatui_dependency": {
+        "version": "unknown",
+        "optional": false,
+        "dev_dependency": false
+      },
+      "is_core_library": false
+    },
+    {
       "id": "skrills-dashboard",
       "name": "skrills-dashboard",
       "description": "Terminal UI dashboard for skrills metrics and monitoring",
@@ -122832,17 +123427,16 @@
       "id": "sks3200",
       "name": "sks3200",
       "description": "CLI + TUI manager for XikeStor SKS3200-8E2X switches",
-      "version": "0.1.22",
+      "version": "0.1.23",
       "created_at": "2026-07-22T18:23:44.359281Z",
-      "updated_at": "2026-12-14T15:09:36.656833Z",
-      "downloads": 148,
-      "recent_downloads": 63,
+      "updated_at": "2026-12-15T10:27:59.879805Z",
+      "downloads": 162,
+      "recent_downloads": 77,
       "categories": [
         "command-line-utilities",
         "network-programming"
       ],
       "repository": "https://github.com/planetf1/sks32kmon",
-      "homepage": "https://github.com/planetf1/sks32kmon",
       "ratatui_dependency": {
         "version": "unknown",
         "optional": false,
@@ -124084,6 +124678,28 @@
       "is_core_library": false
     },
     {
+      "id": "sockettop",
+      "name": "sockettop",
+      "description": "See every socket on Linux and the program behind it, live in your terminal",
+      "version": "1.0.0",
+      "created_at": "2026-12-15T15:56:49.615227Z",
+      "updated_at": "2026-12-15T15:56:49.615227Z",
+      "downloads": 2,
+      "recent_downloads": 2,
+      "categories": [
+        "command-line-utilities",
+        "network-programming",
+        "os::linux-apis"
+      ],
+      "repository": "https://github.com/harrisonlake/sockettop",
+      "ratatui_dependency": {
+        "version": "unknown",
+        "optional": false,
+        "dev_dependency": false
+      },
+      "is_core_library": false
+    },
+    {
       "id": "socktop",
       "name": "socktop",
       "description": "Remote system monitor over WebSocket, TUI like top",
@@ -125269,17 +125885,16 @@
       "id": "specdiff",
       "name": "specdiff",
       "description": "Show test outline changes on a branch",
-      "version": "0.21.8",
+      "version": "0.21.9",
       "created_at": "2026-04-18T02:58:49.528061Z",
-      "updated_at": "2026-10-28T20:48:03.393960Z",
-      "downloads": 223,
-      "recent_downloads": 92,
+      "updated_at": "2026-12-15T16:08:04.500595Z",
+      "downloads": 243,
+      "recent_downloads": 103,
       "categories": [
         "command-line-utilities",
         "development-tools::testing"
       ],
       "repository": "https://github.com/michaeldhopkins/specdiff",
-      "homepage": "https://github.com/michaeldhopkins/specdiff",
       "ratatui_dependency": {
         "version": "unknown",
         "optional": false,
@@ -127346,11 +127961,11 @@
       "id": "stakk",
       "name": "stakk",
       "description": "A CLI tool that bridges Jujutsu (jj) bookmarks to GitHub or Forgejo stacked pull requests",
-      "version": "3.0.12",
+      "version": "3.0.14",
       "created_at": "2026-02-19T22:43:25.251477Z",
-      "updated_at": "2026-12-08T19:33:32.832144Z",
-      "downloads": 1923,
-      "recent_downloads": 444,
+      "updated_at": "2026-12-15T13:24:30.995472Z",
+      "downloads": 1947,
+      "recent_downloads": 421,
       "categories": [
         "command-line-utilities",
         "development-tools"
@@ -127525,11 +128140,11 @@
       "id": "starlight-editor",
       "name": "starlight-editor",
       "description": "A mature intuitive terminal text editor built in rust + ratatui that aims to be somewhere between nano and vim, full mouse support, menus, animated starry backgrounds and 900 themes.",
-      "version": "0.1.4",
+      "version": "0.1.5",
       "created_at": "2026-12-13T23:57:38.555854Z",
-      "updated_at": "2026-12-14T16:15:08.80033Z",
-      "downloads": 4,
-      "recent_downloads": 4,
+      "updated_at": "2026-12-14T17:57:24.549754Z",
+      "downloads": 12,
+      "recent_downloads": 12,
       "categories": [
         "command-line-utilities",
         "text-editors"
@@ -128274,16 +128889,16 @@
       "id": "stop-bots",
       "name": "stop-bots",
       "description": "A TUI and CLI that help you configure your server to stop bad bots without hiding behind a CDN. Works with NGINX, Apache or Traefik, and nftables or iptables.",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "created_at": "2026-09-14T12:35:35.639708Z",
-      "updated_at": "2026-12-07T13:00:36.073238Z",
-      "downloads": 260,
-      "recent_downloads": 260,
+      "updated_at": "2026-12-15T16:45:01.271173Z",
+      "downloads": 262,
+      "recent_downloads": 241,
       "categories": [
         "command-line-utilities",
         "network-programming",
-        "security",
-        "web-programming"
+        "web-programming",
+        "security"
       ],
       "repository": "https://github.com/ivankovic/stop-bots",
       "ratatui_dependency": {
@@ -128913,15 +129528,16 @@
       "id": "stuva",
       "name": "stuva",
       "description": "Install prebuilt release archives into your home directory, and keep track of them",
-      "version": "0.0.16",
+      "version": "0.0.22",
       "created_at": "2026-12-12T05:58:47.505766Z",
-      "updated_at": "2026-12-13T09:47:21.802539Z",
-      "downloads": 23,
-      "recent_downloads": 23,
+      "updated_at": "2026-12-15T11:00:52.492233Z",
+      "downloads": 37,
+      "recent_downloads": 37,
       "categories": [
         "command-line-utilities"
       ],
       "repository": "https://github.com/udoprog/stuva",
+      "homepage": "https://udoprog.github.io/stuva/",
       "documentation": "https://udoprog.github.io/stuva/#/manual/",
       "ratatui_dependency": {
         "version": "unknown",
@@ -129419,11 +130035,11 @@
       "id": "superfluid",
       "name": "superfluid",
       "description": "The superfluid daemon: durable session store (WAL, verbatim token spans, epochs), generation runtime over Link W, and the native session API",
-      "version": "0.2.8",
+      "version": "0.2.9",
       "created_at": "2026-10-08T16:46:43.928623Z",
-      "updated_at": "2026-12-10T15:36:41.956747Z",
-      "downloads": 211,
-      "recent_downloads": 211,
+      "updated_at": "2026-12-15T16:58:06.411394Z",
+      "downloads": 214,
+      "recent_downloads": 214,
       "categories": [
         "command-line-utilities",
         "science"
@@ -129732,11 +130348,11 @@
       "id": "swapdex",
       "name": "swapdex",
       "description": "Switch between multiple Claude Code, Codex, Gemini, and Antigravity login accounts, locally and safely.",
-      "version": "0.167.51",
+      "version": "0.167.54",
       "created_at": "2026-07-06T00:14:28.101686Z",
-      "updated_at": "2026-12-10T00:33:53.775980Z",
-      "downloads": 4293,
-      "recent_downloads": 1073,
+      "updated_at": "2026-12-15T10:12:41.965478Z",
+      "downloads": 4299,
+      "recent_downloads": 916,
       "categories": [
         "command-line-utilities",
         "development-tools"
@@ -129799,11 +130415,11 @@
       "id": "swarm-control",
       "name": "swarm-control",
       "description": "Instancie des agents IA persistants via LiteMCP en Rust. Chaque agent créé = 1 profil et 1 exécutable : il vit, se souvient et communique avec ses pairs. Compatible Hermes (natif), Claude Code, Antigravity, AutoClaw (profils et moteur zcode), grokbot, opencode, Kilo/Cline, OpenClaw, et extensible à tout runner CLI.",
-      "version": "0.7.14",
+      "version": "0.7.17",
       "created_at": "2026-11-27T18:50:45.999401Z",
-      "updated_at": "2026-12-13T22:50:24.004706Z",
-      "downloads": 67,
-      "recent_downloads": 67,
+      "updated_at": "2026-12-15T01:42:29.074588Z",
+      "downloads": 72,
+      "recent_downloads": 72,
       "categories": [
         "command-line-utilities",
         "development-tools"
@@ -129832,6 +130448,27 @@
         "development-tools"
       ],
       "repository": "https://github.com/zeapo/swarmit",
+      "ratatui_dependency": {
+        "version": "unknown",
+        "optional": false,
+        "dev_dependency": false
+      },
+      "is_core_library": false
+    },
+    {
+      "id": "swarmtop",
+      "name": "swarmtop",
+      "description": "Zero-config, provably offline async Rust btop for AI coding agents (Claude Code, Codex, OpenCode, Copilot CLI)",
+      "version": "0.1.0",
+      "created_at": "2026-12-14T23:57:31.370291Z",
+      "updated_at": "2026-12-14T23:57:31.370291Z",
+      "downloads": 1,
+      "recent_downloads": 1,
+      "categories": [
+        "command-line-utilities"
+      ],
+      "repository": "https://github.com/jafreck/swarmtop",
+      "homepage": "https://github.com/jafreck/swarmtop#readme",
       "ratatui_dependency": {
         "version": "unknown",
         "optional": false,
@@ -130838,9 +131475,9 @@
       "description": "Command line and terminal UI of Taba, the self-hosted messaging cluster: topics, queues, FIFO, pub/sub and Kafka-style streams, browsed like in a Kafka UI with the lag of each consumer group.",
       "version": "0.3.31",
       "created_at": "2026-10-18T16:01:38.815771Z",
-      "updated_at": "2026-12-12T02:55:44.42659Z",
-      "downloads": 950,
-      "recent_downloads": 950,
+      "updated_at": "2026-12-15T12:17:41.169354Z",
+      "downloads": 955,
+      "recent_downloads": 955,
       "categories": [
         "command-line-utilities",
         "network-programming"
@@ -130938,6 +131575,26 @@
       "is_core_library": false
     },
     {
+      "id": "tach",
+      "name": "tach",
+      "description": "Pure-Rust terminal system monitor with braille wave graphs, mirrored I/O horizons, and animated glow bars",
+      "version": "0.1.1",
+      "created_at": "2026-12-15T00:02:10.465711Z",
+      "updated_at": "2026-12-15T06:40:55.858637Z",
+      "downloads": 10,
+      "recent_downloads": 10,
+      "categories": [
+        "command-line-utilities"
+      ],
+      "repository": "https://github.com/l1a/tach",
+      "ratatui_dependency": {
+        "version": "unknown",
+        "optional": false,
+        "dev_dependency": false
+      },
+      "is_core_library": false
+    },
+    {
       "id": "tachyon-fetch",
       "name": "tachyon-fetch",
       "description": "A cockpit-grade system readout with a built-in configurator",
@@ -130984,11 +131641,11 @@
       "id": "tacive",
       "name": "tacive",
       "description": "tacive CLI and standalone source runtime.",
-      "version": "0.1.5",
+      "version": "0.1.7",
       "created_at": "2026-12-10T03:35:05.810938Z",
-      "updated_at": "2026-12-14T03:23:16.46902Z",
-      "downloads": 5,
-      "recent_downloads": 5,
+      "updated_at": "2026-12-15T18:18:17.361913Z",
+      "downloads": 9,
+      "recent_downloads": 9,
       "categories": [
         "command-line-utilities",
         "network-programming",
@@ -131276,11 +131933,11 @@
       "id": "taimux-cli",
       "name": "taimux-cli",
       "description": "The taimux picker: the TUI, the row layout, restart, resurrect and ssh federation.",
-      "version": "0.28.2",
+      "version": "0.29.0",
       "created_at": "2026-09-15T18:19:22.643857Z",
-      "updated_at": "2026-12-14T08:32:29.505815Z",
-      "downloads": 393,
-      "recent_downloads": 381,
+      "updated_at": "2026-12-15T08:31:26.121878Z",
+      "downloads": 398,
+      "recent_downloads": 386,
       "categories": [],
       "repository": "https://github.com/pdecat/taimux",
       "ratatui_dependency": {
@@ -132939,12 +133596,12 @@
     {
       "id": "tell-tail",
       "name": "tell-tail",
-      "description": "tail -f and local flight recorder for Codex, Claude Code/Desktop, Antigravity, Cursor IDE, MCP servers, and local app logs.",
-      "version": "0.8.1",
+      "description": "tail -f and local flight recorder for Codex, Claude, Antigravity, Cursor, OpenCode, Hermes, Pi, MCP servers, and local logs.",
+      "version": "0.10.0",
       "created_at": "2026-10-28T23:03:09.934737Z",
-      "updated_at": "2026-12-13T06:03:47.833362Z",
-      "downloads": 70,
-      "recent_downloads": 70,
+      "updated_at": "2026-12-15T19:08:07.736879Z",
+      "downloads": 73,
+      "recent_downloads": 73,
       "categories": [
         "command-line-utilities",
         "development-tools::debugging"
@@ -133618,16 +134275,16 @@
       "id": "termbf",
       "name": "termbf",
       "description": "Terminal Brainf*ck visualizer",
-      "version": "0.1.2",
+      "version": "0.2.0",
       "created_at": "2024-04-03T09:33:26.667923Z",
-      "updated_at": "2025-07-27T06:48:40.518687Z",
-      "downloads": 3001,
-      "recent_downloads": 10,
+      "updated_at": "2026-12-15T06:28:49.018541Z",
+      "downloads": 3036,
+      "recent_downloads": 12,
       "categories": [
         "command-line-utilities"
       ],
       "repository": "https://github.com/lusingander/termbf",
-      "homepage": "https://github.com/lusingander/termbf",
+      "documentation": "https://lusingander.github.io/termbf/",
       "ratatui_dependency": {
         "version": "unknown",
         "optional": false,
@@ -136411,11 +137068,11 @@
       "id": "tidal-player",
       "name": "tidal-player",
       "description": "Terminal Tidal player: standalone, daemon and client",
-      "version": "1.5.7",
+      "version": "1.5.8",
       "created_at": "2026-10-11T17:16:44.202171Z",
-      "updated_at": "2026-12-08T21:34:51.748880Z",
-      "downloads": 248,
-      "recent_downloads": 248,
+      "updated_at": "2026-12-15T19:51:20.369479Z",
+      "downloads": 253,
+      "recent_downloads": 253,
       "categories": [
         "command-line-utilities",
         "multimedia::audio"
@@ -139824,11 +140481,11 @@
       "id": "tr300-tui",
       "name": "tr300-tui",
       "description": "Real-time interactive system diagnostic TUI",
-      "version": "4.2.1",
+      "version": "4.2.2",
       "created_at": "2026-05-11T03:57:58.976258Z",
-      "updated_at": "2026-12-13T23:20:35.957561Z",
-      "downloads": 318,
-      "recent_downloads": 87,
+      "updated_at": "2026-12-15T02:18:17.662307Z",
+      "downloads": 322,
+      "recent_downloads": 91,
       "categories": [
         "command-line-utilities"
       ],
@@ -141449,11 +142106,11 @@
       "id": "tt-stack",
       "name": "tt-stack",
       "description": "A terminal UI for git that shows a stack of pull request branches as one timeline and does the stack operations for you",
-      "version": "0.1.1",
+      "version": "0.2.0",
       "created_at": "2026-12-14T15:02:52.408861Z",
-      "updated_at": "2026-12-14T15:02:52.408861Z",
-      "downloads": 0,
-      "recent_downloads": 0,
+      "updated_at": "2026-12-15T09:14:24.355726Z",
+      "downloads": 3,
+      "recent_downloads": 3,
       "categories": [
         "command-line-utilities",
         "development-tools"
@@ -141838,11 +142495,11 @@
       "id": "tubetui",
       "name": "tubetui",
       "description": "YouTube and your local videos and music in the terminal: tabs, video embedded in kitty via mpv, thumbnails in kitty, iTerm2/WezTerm and Sixel terminals, subscriptions, playlists, history with resume, downloads, SponsorBlock, chapters, comments and browser login",
-      "version": "0.13.7",
+      "version": "0.13.10",
       "created_at": "2026-10-10T00:07:13.665079Z",
-      "updated_at": "2026-12-13T19:15:10.555788Z",
-      "downloads": 691,
-      "recent_downloads": 691,
+      "updated_at": "2026-12-15T10:54:30.919959Z",
+      "downloads": 713,
+      "recent_downloads": 713,
       "categories": [
         "command-line-utilities",
         "multimedia::video"
@@ -145003,8 +145660,8 @@
       "version": "1.1.1",
       "created_at": "2026-12-14T16:58:36.994233Z",
       "updated_at": "2026-12-14T17:18:48.204756Z",
-      "downloads": 0,
-      "recent_downloads": 0,
+      "downloads": 9,
+      "recent_downloads": 9,
       "categories": [
         "command-line-utilities",
         "multimedia::audio"
@@ -145714,11 +146371,11 @@
       "id": "turbojet",
       "name": "turbojet",
       "description": "Turbojet: a FIX session engine with typed messages, storage, TLS, and acceptor/initiator transports",
-      "version": "0.12.2",
-      "created_at": "2026-09-29T21:23:00.455720Z",
-      "updated_at": "2026-12-04T03:00:14.525045Z",
-      "downloads": 1060,
-      "recent_downloads": 1060,
+      "version": "0.13.0",
+      "created_at": "2026-09-29T21:23:00.45572Z",
+      "updated_at": "2026-12-15T18:13:05.42544Z",
+      "downloads": 1229,
+      "recent_downloads": 1229,
       "categories": [
         "finance",
         "network-programming"
@@ -146344,11 +147001,11 @@
       "id": "tycho-simulation",
       "name": "tycho-simulation",
       "description": "Provides tools for interacting with protocol states, calculating spot prices, and quoting token swaps.",
-      "version": "0.565.0",
+      "version": "0.568.0",
       "created_at": "2025-12-16T16:33:09.313832Z",
-      "updated_at": "2026-12-14T11:56:42.187695Z",
-      "downloads": 50172,
-      "recent_downloads": 25600,
+      "updated_at": "2026-12-15T15:18:49.21793Z",
+      "downloads": 50642,
+      "recent_downloads": 25922,
       "categories": [
         "cryptography::cryptocurrencies",
         "finance"
@@ -147389,11 +148046,11 @@
       "id": "uncurses-ratatui",
       "name": "uncurses-ratatui",
       "description": "Integration adapter for the uncurses terminal rendering library",
-      "version": "0.0.9",
+      "version": "0.0.11",
       "created_at": "2026-05-29T14:39:52.302782Z",
-      "updated_at": "2026-11-25T15:59:08.425343Z",
-      "downloads": 141,
-      "recent_downloads": 69,
+      "updated_at": "2026-12-15T19:56:50.775875Z",
+      "downloads": 146,
+      "recent_downloads": 53,
       "categories": [
         "command-line-interface",
         "rendering"
@@ -147687,11 +148344,11 @@
       "id": "unpushed",
       "name": "unpushed",
       "description": "Overview of unpushed commits across many git checkouts",
-      "version": "0.7.0",
+      "version": "0.8.0",
       "created_at": "2026-10-19T14:51:37.835669Z",
-      "updated_at": "2026-12-10T06:19:35.262816Z",
-      "downloads": 59,
-      "recent_downloads": 59,
+      "updated_at": "2026-12-15T09:24:06.476735Z",
+      "downloads": 62,
+      "recent_downloads": 62,
       "categories": [
         "command-line-utilities",
         "development-tools"
@@ -148700,11 +149357,11 @@
       "id": "vcon-server",
       "name": "vcon-server",
       "description": "Stores vCons encrypted at rest, on local disk or in an S3 bucket (as objects or Parquet files), and returns them to authorized readers.",
-      "version": "0.4.26",
+      "version": "0.4.27",
       "created_at": "2026-10-26T15:14:57.134395Z",
-      "updated_at": "2026-12-14T12:40:48.597944Z",
-      "downloads": 1811,
-      "recent_downloads": 1811,
+      "updated_at": "2026-12-15T02:37:12.75224Z",
+      "downloads": 1885,
+      "recent_downloads": 1885,
       "categories": [
         "cryptography",
         "web-programming::http-server"
@@ -149896,11 +150553,11 @@
       "id": "vigia",
       "name": "vigia",
       "description": "A live diff monitor for the terminal, and a note wire to the coding agent in the pane beside it.",
-      "version": "1.3.1",
+      "version": "1.5.0",
       "created_at": "2026-08-09T10:01:48.242699Z",
-      "updated_at": "2026-12-14T06:03:57.054787Z",
-      "downloads": 1263,
-      "recent_downloads": 221,
+      "updated_at": "2026-12-15T20:05:39.176683Z",
+      "downloads": 1271,
+      "recent_downloads": 229,
       "categories": [
         "command-line-utilities",
         "development-tools"
@@ -150210,14 +150867,14 @@
       "id": "virtuoso-cli",
       "name": "virtuoso-cli",
       "description": "CLI tool to control Cadence Virtuoso from anywhere, locally or remotely",
-      "version": "1.3.6",
+      "version": "1.3.8",
       "created_at": "2026-04-08T03:19:20.471509Z",
-      "updated_at": "2026-11-12T00:12:24.499821Z",
-      "downloads": 939,
-      "recent_downloads": 178,
+      "updated_at": "2026-12-15T10:43:13.281214Z",
+      "downloads": 1005,
+      "recent_downloads": 99,
       "categories": [
-        "development-tools",
-        "command-line-utilities"
+        "command-line-utilities",
+        "development-tools"
       ],
       "repository": "https://github.com/deanyou/virtuoso-cli",
       "homepage": "https://github.com/deanyou/virtuoso-cli",
@@ -150296,11 +150953,11 @@
       "id": "vivo",
       "name": "vivo",
       "description": "restic backup orchestrator with multi-remote sync and SOPS-encrypted secrets",
-      "version": "0.18.2",
+      "version": "0.20.0",
       "created_at": "2024-09-21T04:31:39.968506Z",
-      "updated_at": "2026-10-23T14:50:15.260497Z",
-      "downloads": 1559,
-      "recent_downloads": 131,
+      "updated_at": "2026-12-15T21:25:57.932357Z",
+      "downloads": 1593,
+      "recent_downloads": 108,
       "categories": [
         "command-line-utilities"
       ],
@@ -150692,11 +151349,11 @@
       "id": "vlat",
       "name": "vlat",
       "description": "A modern terminal latency monitor with multiple probe protocols and TUI visualization",
-      "version": "0.1.22",
+      "version": "0.1.23",
       "created_at": "2026-09-13T21:33:24.540272Z",
-      "updated_at": "2026-12-04T01:32:14.514269Z",
-      "downloads": 65,
-      "recent_downloads": 65,
+      "updated_at": "2026-12-14T20:33:21.264408Z",
+      "downloads": 87,
+      "recent_downloads": 74,
       "categories": [
         "command-line-utilities",
         "network-programming"
@@ -151269,11 +151926,11 @@
       "id": "vta-cli-common",
       "name": "vta-cli-common",
       "description": "Shared CLI command handlers and rendering helpers for VTA CLIs",
-      "version": "0.83.0",
+      "version": "0.84.0",
       "created_at": "2026-03-29T09:07:39.657764Z",
-      "updated_at": "2026-12-14T12:12:40.984855Z",
-      "downloads": 14513,
-      "recent_downloads": 8710,
+      "updated_at": "2026-12-15T14:50:14.355839Z",
+      "downloads": 14578,
+      "recent_downloads": 8591,
       "categories": [],
       "repository": "https://github.com/OpenVTC/verifiable-trust-infrastructure",
       "ratatui_dependency": {
@@ -151287,11 +151944,11 @@
       "id": "vtcode",
       "name": "vtcode",
       "description": "A Rust-based terminal coding agent with modular architecture supporting multiple LLM providers",
-      "version": "0.190.0",
+      "version": "0.191.1",
       "created_at": "2025-09-18T15:48:49.80251Z",
-      "updated_at": "2026-12-12T15:17:36.271948Z",
-      "downloads": 31023,
-      "recent_downloads": 1796,
+      "updated_at": "2026-12-15T05:39:17.852515Z",
+      "downloads": 31034,
+      "recent_downloads": 1768,
       "categories": [
         "api-bindings",
         "command-line-utilities",
@@ -151378,11 +152035,11 @@
       "id": "vtcode-diff",
       "name": "vtcode-diff",
       "description": "Bounded structured text diffs and renderer-neutral terminal preview rows",
-      "version": "0.190.0",
+      "version": "0.191.1",
       "created_at": "2026-09-15T08:31:04.211053Z",
-      "updated_at": "2026-12-12T15:01:31.139853Z",
-      "downloads": 8399,
-      "recent_downloads": 8399,
+      "updated_at": "2026-12-15T05:22:21.694961Z",
+      "downloads": 8604,
+      "recent_downloads": 8548,
       "categories": [
         "development-tools",
         "text-processing"
@@ -151445,11 +152102,11 @@
       "id": "vtcode-tui-runtime",
       "name": "vtcode-tui-runtime",
       "description": "Terminal-rendering and inline-UI runtime extracted from vtcode-core",
-      "version": "0.190.0",
+      "version": "0.191.1",
       "created_at": "2026-11-17T07:06:43.894596Z",
-      "updated_at": "2026-12-12T15:12:05.114021Z",
-      "downloads": 343,
-      "recent_downloads": 343,
+      "updated_at": "2026-12-15T05:34:52.132671Z",
+      "downloads": 378,
+      "recent_downloads": 378,
       "categories": [
         "command-line-interface",
         "development-tools"
@@ -151467,11 +152124,11 @@
       "id": "vtcode-ui",
       "name": "vtcode-ui",
       "description": "Unified UI crate for VT Code: design system, theme registry, and TUI framework",
-      "version": "0.190.0",
+      "version": "0.191.1",
       "created_at": "2026-06-10T16:12:24.305766Z",
-      "updated_at": "2026-12-12T15:08:53.014316Z",
-      "downloads": 6898,
-      "recent_downloads": 3670,
+      "updated_at": "2026-12-15T05:30:20.229335Z",
+      "downloads": 6946,
+      "recent_downloads": 3640,
       "categories": [
         "command-line-utilities",
         "development-tools"
@@ -153379,10 +154036,10 @@
       "id": "wikid",
       "name": "wikid",
       "description": "feature-rich terminal wikipedia client",
-      "version": "3.3.0",
+      "version": "3.4.1",
       "created_at": "2026-08-08T13:09:18.494281Z",
-      "updated_at": "2026-12-13T13:33:10.318749Z",
-      "downloads": 522,
+      "updated_at": "2026-12-15T17:35:07.405638Z",
+      "downloads": 538,
       "recent_downloads": 91,
       "categories": [
         "command-line-utilities"
@@ -154045,11 +154702,11 @@
       "id": "workmux",
       "name": "workmux",
       "description": "An opinionated workflow tool that orchestrates git worktrees and tmux",
-      "version": "0.1.287",
+      "version": "0.1.288",
       "created_at": "2025-11-04T22:38:47.162117Z",
-      "updated_at": "2026-12-13T22:41:11.347101Z",
-      "downloads": 8080,
-      "recent_downloads": 1205,
+      "updated_at": "2026-12-14T22:03:14.208053Z",
+      "downloads": 8094,
+      "recent_downloads": 1196,
       "categories": [],
       "repository": "https://github.com/raine/workmux",
       "homepage": "https://github.com/raine/workmux",
@@ -154610,17 +155267,16 @@
       "id": "wstrace",
       "name": "wstrace",
       "description": "High-performance zero-driver Windows system and API monitor in Rust",
-      "version": "0.2.2",
-      "created_at": "2026-10-17T17:34:20.271650Z",
-      "updated_at": "2026-10-17T17:34:20.271650Z",
-      "downloads": 8,
-      "recent_downloads": 8,
+      "version": "0.3.0",
+      "created_at": "2026-10-17T17:34:20.27165Z",
+      "updated_at": "2026-12-15T12:36:50.803256Z",
+      "downloads": 16,
+      "recent_downloads": 16,
       "categories": [
         "command-line-utilities",
         "development-tools::debugging"
       ],
       "repository": "https://github.com/gilnett/wstrace",
-      "homepage": "https://github.com/gilnett/wstrace",
       "ratatui_dependency": {
         "version": "unknown",
         "optional": false,
@@ -156609,11 +157265,11 @@
       "id": "yawn-cli",
       "name": "yawn-cli",
       "description": "The `yawn` command line tool: argument handling, event pipeline and terminal UI",
-      "version": "0.2.0",
+      "version": "0.2.1",
       "created_at": "2026-11-25T07:48:49.538762Z",
-      "updated_at": "2026-12-10T14:25:50.082826Z",
-      "downloads": 3,
-      "recent_downloads": 3,
+      "updated_at": "2026-12-15T07:06:06.349206Z",
+      "downloads": 7,
+      "recent_downloads": 7,
       "categories": [
         "command-line-utilities",
         "development-tools",
@@ -157237,11 +157893,11 @@
       "id": "yoctui",
       "name": "yoctui",
       "description": "Terminal workbench for Yocto and BitBake development",
-      "version": "0.1.377",
+      "version": "0.1.390",
       "created_at": "2026-08-18T07:36:54.798965Z",
-      "updated_at": "2026-12-08T17:27:45.382592Z",
-      "downloads": 249,
-      "recent_downloads": 204,
+      "updated_at": "2026-12-14T20:28:13.605268Z",
+      "downloads": 253,
+      "recent_downloads": 193,
       "categories": [
         "command-line-utilities",
         "development-tools"
@@ -157259,11 +157915,11 @@
       "id": "yoctui-ui",
       "name": "yoctui-ui",
       "description": "Ratatui rendering layer for Yoctui",
-      "version": "0.1.377",
+      "version": "0.1.390",
       "created_at": "2026-08-18T07:31:27.044031Z",
-      "updated_at": "2026-12-08T17:22:15.988507Z",
-      "downloads": 360,
-      "recent_downloads": 302,
+      "updated_at": "2026-12-14T20:28:09.692886Z",
+      "downloads": 369,
+      "recent_downloads": 290,
       "categories": [],
       "repository": "https://github.com/0xbadcaffe/yoctui",
       "homepage": "https://github.com/0xbadcaffe/yoctui",
@@ -158736,11 +159392,11 @@
       "id": "ziyuan-tui",
       "name": "ziyuan-tui",
       "description": "终端界面：紫垣（ZiYuan）的内部组件，供 ziyuan-cli 使用；Rust API 不保证稳定。",
-      "version": "1.58.0",
+      "version": "1.59.0",
       "created_at": "2026-10-30T16:40:31.045633Z",
-      "updated_at": "2026-12-14T01:56:26.950352Z",
-      "downloads": 1151,
-      "recent_downloads": 1151,
+      "updated_at": "2026-12-15T18:10:14.380424Z",
+      "downloads": 1168,
+      "recent_downloads": 1168,
       "categories": [],
       "repository": "https://github.com/YuuUehara/Ziyuan",
       "ratatui_dependency": {
@@ -158888,11 +159544,11 @@
       "id": "zoi-cli",
       "name": "zoi-cli",
       "description": "Advanced Package Manager & Environment Orchestrator",
-      "version": "1.35.2",
+      "version": "1.35.3",
       "created_at": "2026-07-30T19:13:17.345734Z",
-      "updated_at": "2026-12-12T03:13:42.497439Z",
-      "downloads": 1779,
-      "recent_downloads": 1142,
+      "updated_at": "2026-12-15T12:24:06.668791Z",
+      "downloads": 1812,
+      "recent_downloads": 1153,
       "categories": [
         "command-line-utilities",
         "development-tools"
@@ -159127,11 +159783,11 @@
       "id": "ztest_ui",
       "name": "ztest_ui",
       "description": "Terminal rendering and the pinned run console for `ztest`; internal, no semver guarantee.",
-      "version": "0.2.3",
+      "version": "0.2.4",
       "created_at": "2026-08-18T21:21:30.52112Z",
-      "updated_at": "2026-12-12T00:08:10.763839Z",
-      "downloads": 917,
-      "recent_downloads": 527,
+      "updated_at": "2026-12-14T17:49:31.058925Z",
+      "downloads": 927,
+      "recent_downloads": 442,
       "categories": [
         "cryptography::cryptocurrencies",
         "development-tools::testing"
